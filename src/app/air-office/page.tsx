@@ -257,41 +257,70 @@ export default function AIROfficePage() {
             <p>
               <strong className="text-foreground">AIR Office is your personal AI safety lab in an app</strong>, bringing grounded knowledge management, guardrails tooling, and shareable AI agent harness automations into a user-friendly workspace that adapts to your workflow. Designed for scientists, engineers, evaluators, policy teams, and independent researchers working on transformative AI and its consequences, it keeps your work private, structured, and consistent across sessions instead of scattering across disconnected tools. Together, these capabilities democratize access while supporting human capacity building and open infrastructure across the AI safety and governance ecosystem.
             </p>
-            <p>
-              AIR Office is developed by{" "}
-              <Link href="/" className="underline hover:text-foreground transition-colors">
-                Gyro Governance Lab
-              </Link>{" "}
-              as part of its work on AI safety and existential risk preparedness.
-            </p>
-            <p>
-              Agentic chat and tool use run on the{" "}
-              <a
-                href="https://github.com/github/copilot-sdk"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline hover:text-foreground transition-colors"
-              >
-                Microsoft Copilot SDK
-              </a>{" "}
-              harness, including bring-your-own-key and local model endpoints.
-            </p>
+            <div className="glass-card-inner rounded-xl p-4 sm:p-6 space-y-3">
+              <p>
+                AIR Office is developed by{" "}
+                <Link href="/" className="underline hover:text-foreground transition-colors">
+                  Gyro Governance Lab
+                </Link>{" "}
+                as part of its work on AI safety and existential risk preparedness.
+              </p>
+              <p>
+                Agentic chat and tool use run on the{" "}
+                <a
+                  href="https://github.com/github/copilot-sdk"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-foreground transition-colors"
+                >
+                  Microsoft Copilot SDK
+                </a>{" "}
+                harness, including bring-your-own-key and local model endpoints.
+              </p>
+            </div>
           </div>
         </LiquidGlassCard>
       </div>
 
       {/* Interactive product demo */}
-      <div className="mb-12 animate-fade-in-up">
+      <div id="explore-the-workspace" className="mb-12 animate-fade-in-up scroll-mt-32">
         <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-2">
               <div className="text-6xl mb-4">🧭</div>
               <h2 className="text-2xl font-bold text-foreground mb-2">Explore the workspace</h2>
             </div>
+
             <p className="text-foreground-secondary text-base sm:text-lg text-center mb-6 max-w-2xl mx-auto">
               Open Home, Programs, notes, sample chats, agents, Calendar, and Arcade from the seeded showcase.
             </p>
             <AIROfficeStaticDemo />
+          </div>
+        </LiquidGlassCard>
+      </div>
+
+      {/* Audience guides */}
+      <div className="mb-12 animate-fade-in-up">
+        <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
+          <div className="relative z-10 p-4 sm:p-6 md:p-8">
+            <div className="text-center mb-6">
+              <div className="text-6xl mb-4">🧩</div>
+              <h2 className="text-2xl font-bold text-foreground">Where do you fit?</h2>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2">
+              <Link href="/air-office/community/" className="glass-card-inner rounded-xl p-4 sm:p-6 hover:bg-white/60 dark:hover:bg-white/10 transition-colors">
+                <h3 className="text-xl font-bold text-foreground mb-2">Community and funders</h3>
+                <p className="text-foreground-secondary text-base">
+                  For fellowships, institutes, and programme partners who want research methods to outlast the project that produced them.
+                </p>
+              </Link>
+              <Link href="/air-office/sovereignty/" className="glass-card-inner rounded-xl p-4 sm:p-6 hover:bg-white/60 dark:hover:bg-white/10 transition-colors">
+                <h3 className="text-xl font-bold text-foreground mb-2">Sovereignty and local-first</h3>
+                <p className="text-foreground-secondary text-base">
+                  For teams that need cited answers, inspectable review records, and privacy they can verify. The workspace and its data stay on their own machines.
+                </p>
+              </Link>
+            </div>
           </div>
         </LiquidGlassCard>
       </div>
@@ -502,7 +531,7 @@ export default function AIROfficePage() {
       </div>
 
       {/* Security & Privacy */}
-      <div className="mb-12 animate-fade-in-up">
+      <div id="security-privacy" className="mb-12 animate-fade-in-up scroll-mt-32">
         <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8 space-y-8">
             <div className="text-center">
@@ -575,7 +604,7 @@ export default function AIROfficePage() {
       </div>
 
       {/* Alpha Release */}
-      <div className="mb-12 animate-fade-in-up">
+      <div id="download" className="mb-12 animate-fade-in-up scroll-mt-32">
         <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-6">

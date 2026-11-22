@@ -189,7 +189,7 @@ export default function About() {
                     {item.highlight ? <p className="mt-3 text-sm text-foreground-tertiary">{item.highlight}</p> : null}
                     {item.title.includes("AI Safety Evaluation") ? (
                       <div className="mt-5 overflow-x-auto">
-                        <table className="w-full min-w-[640px] text-sm">
+                        <table className="w-full text-sm">
                           <thead>
                             <tr className="text-left text-foreground-tertiary">
                               <th className="py-2 pr-4">Metric</th>
