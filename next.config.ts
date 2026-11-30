@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: 'export',
+  // Isolate production build from the dev server's .next cache.
+  distDir: process.env.NEXT_DIST_DIR ?? '.next',
   trailingSlash: true,
   images: {
     unoptimized: true,

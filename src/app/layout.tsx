@@ -324,7 +324,7 @@ export default function RootLayout({
                     <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-2 text-sm">
                       <Link href="/" className="text-foreground-secondary hover:text-classic-blue transition-colors duration-200 font-medium">Home</Link>
                       <span className="text-foreground-tertiary flex items-center px-1">•</span>
-                      <Link href="/about" className="text-foreground-secondary hover:text-classic-blue transition-colors duration-200 font-medium">About Gyro Governance</Link>
+                      <Link href="/about" className="text-foreground-secondary hover:text-classic-blue transition-colors duration-200 font-medium">About</Link>
                       <span className="text-foreground-tertiary flex items-center px-1">•</span>
                       <Link href="/air-office" className="text-foreground-secondary hover:text-classic-blue transition-colors duration-200 font-medium">AIR Office</Link>
                       <span className="text-foreground-tertiary flex items-center px-1">•</span>

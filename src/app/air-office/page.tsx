@@ -7,6 +7,7 @@ import WindowsIcon from "@/components/icons/WindowsIcon";
 import AppleIcon from "@/components/icons/AppleIcon";
 import AIROfficeStaticDemo from "@/components/AIROfficeStaticDemo";
 import AIROfficeWalkthroughVideo from "@/components/AIROfficeWalkthroughVideo";
+import ExternalLinkIcon from "@/components/icons/ExternalLinkIcon";
 import ZoomableImage from "@/components/ZoomableImage";
 import SoftwareSchema from "@/components/SoftwareSchema";
 
@@ -246,6 +247,22 @@ export default function AIROfficePage() {
         </LiquidGlassCard>
       </div>
 
+      {/* Walkthrough video */}
+      <div className="mb-12 animate-fade-in-up">
+        <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
+          <div className="relative z-10 p-4 sm:p-6 md:p-8">
+            <div className="text-center mb-2">
+              <div className="text-6xl mb-4">🎬</div>
+              <h2 className="text-2xl font-bold text-foreground mb-2">Walkthrough</h2>
+            </div>
+            <p className="text-foreground-secondary text-base sm:text-lg text-center mb-6 max-w-2xl mx-auto">
+              A short recorded tour of the AIR Office workspace.
+            </p>
+            <AIROfficeWalkthroughVideo />
+          </div>
+        </LiquidGlassCard>
+      </div>
+
       {/* About */}
       <div className="mb-12 animate-fade-in-up">
         <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
@@ -257,68 +274,38 @@ export default function AIROfficePage() {
             <p>
               <strong className="text-foreground">AIR Office is your personal AI safety lab in an app</strong>, bringing grounded knowledge management, guardrails tooling, and shareable AI agent harness automations into a user-friendly workspace that adapts to your workflow. Designed for scientists, engineers, evaluators, policy teams, and independent researchers working on transformative AI and its consequences, it keeps your work private, structured, and consistent across sessions instead of scattering across disconnected tools. Together, these capabilities democratize access while supporting human capacity building and open infrastructure across the AI safety and governance ecosystem.
             </p>
-            <div className="glass-card-inner rounded-xl p-4 sm:p-6 space-y-3">
-              <p>
-                AIR Office is developed by{" "}
-                <Link href="/" className="underline hover:text-foreground transition-colors">
-                  Gyro Governance Lab
-                </Link>{" "}
-                as part of its work on AI safety and existential risk preparedness.
-              </p>
-              <p>
-                Agentic chat and tool use run on the{" "}
-                <a
-                  href="https://github.com/github/copilot-sdk"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="underline hover:text-foreground transition-colors"
-                >
-                  Microsoft Copilot SDK
-                </a>{" "}
-                harness, including bring-your-own-key and local model endpoints.
-              </p>
-            </div>
-          </div>
-        </LiquidGlassCard>
-      </div>
-
-      {/* Interactive product demo */}
-      <div id="explore-the-workspace" className="mb-12 animate-fade-in-up scroll-mt-32">
-        <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
-          <div className="relative z-10 p-4 sm:p-6 md:p-8">
-            <div className="text-center mb-2">
-              <div className="text-6xl mb-4">🧭</div>
-              <h2 className="text-2xl font-bold text-foreground mb-2">Explore the workspace</h2>
-            </div>
-
-            <p className="text-foreground-secondary text-base sm:text-lg text-center mb-6 max-w-2xl mx-auto">
-              Open Home, Programs, notes, sample chats, agents, Calendar, and Arcade from the seeded showcase.
-            </p>
-            <AIROfficeStaticDemo />
-          </div>
-        </LiquidGlassCard>
-      </div>
-
-      {/* Audience guides */}
-      <div className="mb-12 animate-fade-in-up">
-        <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
-          <div className="relative z-10 p-4 sm:p-6 md:p-8">
-            <div className="text-center mb-6">
-              <div className="text-6xl mb-4">🧩</div>
-              <h2 className="text-2xl font-bold text-foreground">Where do you fit?</h2>
-            </div>
-            <div className="grid gap-4 md:grid-cols-2">
-              <Link href="/air-office/community/" className="glass-card-inner rounded-xl p-4 sm:p-6 hover:bg-white/60 dark:hover:bg-white/10 transition-colors">
-                <h3 className="text-xl font-bold text-foreground mb-2">Community and funders</h3>
-                <p className="text-foreground-secondary text-base">
-                  For fellowships, institutes, and programme partners who want research methods to outlast the project that produced them.
+            <div className="grid gap-4 sm:grid-cols-2">
+              <Link
+                href="/air-office/community"
+                className="glass-card-inner group rounded-xl p-4 sm:p-5 flex flex-col hover:bg-white/60 dark:hover:bg-white/10 transition-colors"
+              >
+                <span className="text-3xl mb-3" aria-hidden="true">🏛️</span>
+                <h3 className="text-base font-bold text-foreground mb-1.5">
+                  For fellowships, institutes and funders
+                </h3>
+                <p className="text-sm text-foreground-secondary mb-4">
+                  Free, MIT-licensed research infrastructure your team can adopt and keep.
                 </p>
+                <span className="mt-auto inline-flex items-center text-sm font-semibold text-classic-blue">
+                  Read the guide
+                  <ExternalLinkIcon className="w-3.5 h-3.5 ml-1.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </span>
               </Link>
-              <Link href="/air-office/sovereignty/" className="glass-card-inner rounded-xl p-4 sm:p-6 hover:bg-white/60 dark:hover:bg-white/10 transition-colors">
-                <h3 className="text-xl font-bold text-foreground mb-2">Sovereignty and local-first</h3>
-                <p className="text-foreground-secondary text-base">
-                  For teams that need cited answers, inspectable review records, and privacy they can verify. The workspace and its data stay on their own machines.
+              <Link
+                href="/air-office/sovereignty"
+                className="glass-card-inner group rounded-xl p-4 sm:p-5 flex flex-col hover:bg-white/60 dark:hover:bg-white/10 transition-colors"
+              >
+                <span className="text-3xl mb-3" aria-hidden="true">🔒</span>
+                <h3 className="text-base font-bold text-foreground mb-1.5">
+                  For private, local-first research
+                </h3>
+                <p className="text-sm text-foreground-secondary mb-4">
+                  Cited answers and inspectable review records, with the data staying on your disk.
                 </p>
+                <span className="mt-auto inline-flex items-center text-sm font-semibold text-classic-blue">
+                  Read the guide
+                  <ExternalLinkIcon className="w-3.5 h-3.5 ml-1.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </span>
               </Link>
             </div>
           </div>
@@ -535,7 +522,7 @@ export default function AIROfficePage() {
         <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8 space-y-8">
             <div className="text-center">
-              <div className="text-6xl mb-4">🔒</div>
+              <div className="text-6xl mb-4">🛡️</div>
               <h2 className="text-2xl font-bold text-foreground">Security &amp; Privacy</h2>
             </div>
             <div>
@@ -587,110 +574,57 @@ export default function AIROfficePage() {
         </LiquidGlassCard>
       </div>
 
-      {/* Walkthrough video — kept far from the interactive demo */}
-      <div className="mb-12 animate-fade-in-up">
+      {/* Interactive product demo */}
+      <div id="explore-the-workspace" className="mb-12 animate-fade-in-up scroll-mt-32">
         <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-2">
-              <div className="text-6xl mb-4">🎬</div>
-              <h2 className="text-2xl font-bold text-foreground mb-2">Walkthrough</h2>
+              <div className="text-6xl mb-4">🧭</div>
+              <h2 className="text-2xl font-bold text-foreground mb-2">Explore the workspace</h2>
             </div>
+
             <p className="text-foreground-secondary text-base sm:text-lg text-center mb-6 max-w-2xl mx-auto">
-              A short recorded tour of the AIR Office workspace.
+              Open Home, Programs, notes, sample chats, agents, Calendar, and Arcade from the seeded showcase.
             </p>
-            <AIROfficeWalkthroughVideo />
+            <AIROfficeStaticDemo />
           </div>
         </LiquidGlassCard>
       </div>
 
-      {/* Alpha Release */}
+      {/* Download */}
       <div id="download" className="mb-12 animate-fade-in-up scroll-mt-32">
         <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-6">
               <div className="text-6xl mb-4">🚀</div>
-              <h2 className="text-2xl font-bold text-foreground">Alpha Release</h2>
+              <h2 className="text-2xl font-bold text-foreground">Download</h2>
             </div>
             <p className="text-foreground-secondary text-base sm:text-lg mb-4 text-center">
-              <a
-                href={DOWNLOADS.release}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline hover:text-foreground transition-colors font-semibold text-foreground"
-              >
-                0.1.0-AIR_Office_Alpha
-              </a>{" "}
-              is the first public desktop build.
+              First public desktop build.
             </p>
-            <div className="overflow-x-auto mb-6">
-              <table className="w-full text-left text-sm sm:text-base text-foreground-secondary border-collapse">
-                <thead>
-                  <tr className="border-b border-border">
-                    <th className="py-2 pr-4 font-semibold text-foreground">Platform</th>
-                    <th className="py-2 font-semibold text-foreground">Download</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr className="border-b border-border/60">
-                    <td className="py-2 pr-4">Windows (x64)</td>
-                    <td className="py-2">
-                      <a href={DOWNLOADS.windows} className="underline hover:text-foreground transition-colors">AIR-Office-Setup-0.1.0-x64.exe</a>
-                    </td>
-                  </tr>
-                  <tr className="border-b border-border/60">
-                    <td className="py-2 pr-4">macOS Apple Silicon</td>
-                    <td className="py-2">
-                      <a href={DOWNLOADS.macArm} className="underline hover:text-foreground transition-colors">AIR-Office-0.1.0-arm64.dmg</a>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="py-2 pr-4">macOS Intel</td>
-                    <td className="py-2">
-                      <a href={DOWNLOADS.macIntel} className="underline hover:text-foreground transition-colors">AIR-Office-0.1.0-x64.dmg</a>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
             <div className="mb-6">
               <DownloadButtons />
             </div>
             <div className="space-y-3 text-foreground-secondary text-base">
+              <div className="glass-card-inner rounded-xl p-4 space-y-2">
+                <p className="text-sm">
+                  <strong className="text-foreground">macOS:</strong>&nbsp;may ask you to approve the app in System Settings → Privacy &amp; Security on first launch.
+                </p>
+                <p className="text-sm">
+                  <strong className="text-foreground">Windows:</strong> may show a SmartScreen prompt; choose "More info" → "Run anyway".
+                </p>
+              </div>
               <p>
-                These builds are unsigned alpha packages. On macOS you may need to open the app from System Settings → Privacy &amp; Security after the first launch. Features may change, and the software can be unstable.
-              </p>
-              <p>
-                If you want to report a problem, open an{" "}
+                Report issues on{" "}
                 <a
                   href="https://github.com/gyrogovernance/air-office/issues"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline hover:text-foreground transition-colors"
                 >
-                  issue
-                </a>
-                . Include the app version, the OS, the model, and the steps to reproduce, and strip API keys and private document content.
-              </p>
-              <p>
-                Full notes:{" "}
-                <a
-                  href="https://github.com/gyrogovernance/air-office/blob/main/CHANGELOG.md"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="underline hover:text-foreground transition-colors"
-                >
-                  CHANGELOG.md
-                </a>
-                . Documentation, citation, and contributor materials are on{" "}
-                <a
-                  href={DOWNLOADS.repo}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="underline hover:text-foreground transition-colors"
-                >
                   GitHub
                 </a>
-                .
+                . Include app version, OS, model, and steps to reproduce. Strip API keys and private document content.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row justify-center gap-3 pt-6">

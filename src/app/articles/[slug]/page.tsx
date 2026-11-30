@@ -321,16 +321,16 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
                         The Walk
                       </h3>
                       <p className="text-foreground-secondary mb-3">
-                        A Journey of Self-Discovery, Augmented Intelligence (AI) & Good Governance. One step at a time. Weekly insights on AI adoption, alignment, and ethical governance.
+                        A Journey of Self-Discovery, Augmented Intelligence (AI) & Good Governance. One step at a time. Insights on AI adoption, alignment, and ethical governance.
                       </p>
                       <a
-                        href="https://www.linkedin.com/newsletters/the-walk-7115036597602967553/"
+                        href="https://korompilias.substack.com/"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium rounded-full transition-colors duration-300"
-                        aria-label="Read The Walk newsletter on LinkedIn (opens in new tab)"
+                        aria-label="Read The Walk newsletter on Substack (opens in new tab)"
                       >
-                        LinkedIn Newsletter
+                        Substack Newsletter
                       </a>
                     </div>
                   </div>

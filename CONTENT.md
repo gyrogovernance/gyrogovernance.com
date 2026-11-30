@@ -74,7 +74,7 @@ AI Governance Lead with over two decades of multidisciplinary experience spannin
 We ensure AI safety is epistemically grounded in mathematical physics and delivered through human capacity building. Our Open-Source work mitigates gradual disempowerment and power concentration from transformative AI, advancing existential risk preparedness.
 
 ### Stats
-- **7** Projects & Apps
+- **8** Projects & Apps
 - **20** Papers & Specs
 - **60** Experiments & Reports
 
@@ -242,6 +242,21 @@ Craft Standards package skills, agents, and Actions you can enable for structure
 - **Security Playbook:** OWASP-grounded assessment methods for AI agents, applications, and code, with companion security Reference packs.
 - **NGO Playbook:** Program design, SDG alignment, monitoring and evaluation, and funding strategy skills adapted from NGO Agent Skills by Lijie Zhou, with related development Reference packs.
 
+**Theory of Change**
+
+Mitigating risks from transformative AI requires rapid, high-rigor research and governance, yet capable tooling remains concentrated inside frontier labs while safety practitioners outside them rely on fragmented, cloud-dependent tools that erode human oversight, lack provenance, and expose sensitive work. AIR Office addresses both bottlenecks by putting free, open-source, local-first desktop infrastructure tailored for AI safety and policy workflows within anyone's reach. By integrating grounded knowledge management, automated auditing tools, and structured memory, the workspace prevents AI-induced epistemic drift while keeping humans in final control. Furthermore, its embedded fellowship program and open market allow practitioners across the field to package their methods into reusable community tools, compounding ecosystem capacity and accelerating high-trust safety interventions that would not occur using general-purpose commercial tools.
+
+**Security & Privacy**
+
+*Local-First Data Sovereignty*: Workspace records stay on your computer. Choose local models for on-machine inference or cloud providers for their models and tools. Hosted providers and enabled connectors receive only what each request needs. Export conversations and notes when you need portable copies. Connecting a folder authorizes that root, and disconnecting it does not delete its files. In Settings and chat you control which tools run and whether changes ask for approval first. A fuller privacy and data-control summary is in the [sovereignty documentation on GitHub](https://github.com/gyrogovernance/air-office/blob/main/docs/sovereignty.md).
+
+*Release Audit*: AIR Office is open source, and its code can be publicly inspected. Before a release is accepted, we check the shipped software with open-source tools for secrets that should never ship, known problems in third-party libraries, license and dependency policy issues in native code, and risky patterns in our own source and in shipped Lab skills. A review that did not finish does not count as a clean result. To report a security issue, see SECURITY.md on GitHub. The release review uses:
+- **TruffleHog**: identifies leaked secrets and credentials
+- **Trivy**: detects vulnerabilities, misconfigurations, and software bills of materials
+- **Semgrep**: scans source code for security flaws using custom patterns
+- **CodeQL**: performs deep semantic analysis on source code
+- **SkillSpector**: evaluates shipped Lab skills
+
 **GitHub Repository**: https://github.com/gyrogovernance/air-office
 
 **Downloads (Alpha 0.1.0):**
@@ -317,6 +332,34 @@ The **hQVM** (Holonomic Quantum Virtual Machine) is a compact finite-state kerne
 **Resources:**
 - Quantum Features: https://github.com/gyrogovernance/superintelligence/blob/main/docs/reports/hQVM_Features_Report.md
 - Kernel Spec: https://github.com/gyrogovernance/superintelligence/blob/main/docs/Gyroscopic_ASI_Foundations.md
+
+**GitHub**: https://github.com/gyrogovernance/superintelligence
+
+### 🔬 hQVM AE — Group-Equivariant Autoencoder
+
+A neuro-symbolic autoencoder suite over a finite group-structured state space, with applications that run from mechanistic interpretability to genomics.
+
+Three model classes (narrow, general, and super) learn to compress and reconstruct symmetries and rules derived from mathematical physics and Gyroscopic ASI theory rather than fitting them to empirical datasets. The kernel generates the datasets, the grammar, and the labels used for training and evaluation.
+
+- **A clean lab for interpretability.** We can open the network and watch which features survive compression, and which ones the model quietly throws away. The kernel supplies percolation benchmarks with known ground truth, so every feature can be scored against a verified answer.
+- **A tool for real science.** The same machinery studies genomes, languages, and other structured data, with every result verified against the underlying rules.
+
+#### 🧬 Genomics Program
+
+The Genomics Program advances programmable nucleic acid research on DNA and RNA through grammar-trained autoencoders of the hQVM AE suite, grounded in first principles. The models read biological sequences through the group-equivariant coordinate system and a formal algebra for nucleotides, codons, and codon-pair transitions derived from CGM theory.
+
+With training restricted to that coordinate system and no biological sequence in the corpus, every reproducible contact between readout and genomic structure that survives composition controls is a signature of the underlying physics. Even the faintest of those marks remains informative, and opens a concrete frontier for genomics.
+
+**Results:**
+
+| Domain | Capacity delivered |
+|--------|-------------------|
+| Synthesis | Scores and ranks synonymous codon-order designs under fixed protein and composition, on a grammar fixed before any biological catalog is read. Across *E. coli*, yeast, SARS-CoV-2, and human chromosome 22, trained Super keeps order memory and climate discrimination under composition controls, with exact K4 symmetry at 3.32e-11. |
+| Topology | Reads membrane-topology climate inside individual genes and ranks synonymous expression under fixed peptide identity. In 492 of 590 *E. coli* membrane genes, transmembrane coding follows lower-shell codon-pair paths than the cytoplasmic stretches of the same gene. A frozen Narrow read lifts held-out membrane classification. Super climate ranks expression across 28,504 yeast variants. |
+
+**Resources:**
+- hQVM AE Genomics Specification: https://github.com/gyrogovernance/superintelligence/blob/main/docs/programs/hQVM_AE_Genomics_Specs.md
+- hQVM AE Genomics Report: https://github.com/gyrogovernance/superintelligence/blob/main/docs/reports/hQVM_AE_Genomics_Report.md
 
 **GitHub**: https://github.com/gyrogovernance/superintelligence
 
@@ -618,6 +661,117 @@ Informing AI Research through timeless Renaissance Insights on Linear Perspectiv
 - Contact: basilkorompilias@gmail.com
 
 ---
+
+## AIR Office Subpages
+
+### Community — Open AI Safety Research Infrastructure for Communities and Funders
+
+AIR Office is free, MIT-licensed research infrastructure for fellowships, institutes and independent researchers. Grounded sources, review workflows, and an integrated code workbench on your own machine.
+
+**Audiences:**
+- Running a literature review: keep papers in one collection, ask grounded questions, compare two models on the same prompt, write synthesis beside sources.
+- Writing against a standard: map each claim to the clause behind it, produce attributed draft, keep review note with submission.
+- Working without a lab budget: no seats, no institutional account, no licence, no usage limit; inference costs are hardware costs.
+- Reviewing security practice: apply OWASP-grounded method with repository connected; diagnostic record stays with project.
+- Running a development programme: NGO Playbook covers programme design, SDG alignment, monitoring and evaluation, funding strategy, with reference collections for UN SDG goals, OECD-DAC evaluation, UNDP digital public infrastructure guidance.
+- Teaching a method: a protocol, its prompts, and its source collection become one installable package.
+
+**What a cohort leaves behind:**
+- Fellowship: programmes, references, methods, review practice in one workspace; next fellow inherits context.
+- Craft: turn a working protocol, prompts, source collections into an installable package.
+- Market: distribute the package as an editable copy; adopting institute adapts it.
+
+**Playbooks shipping with it:**
+- Security Playbook: OWASP-grounded assessment methods for AI agents, applications, code, with companion security reference packs; integrated code workbench runs diagnostics without leaving the app.
+- NGO Playbook: programme design, SDG alignment, monitoring and evaluation, funding strategy, adapted from NGO Agent Skills by Lijie Zhou, with development reference packs.
+
+**Participation:** collecting research methods others can install and run (evaluation protocols, evidence dossiers, policy submissions, threat models, incident write-ups, teaching collections, reference sets). Submit material on GitHub. Funders/partners: discuss programme or funding via email.
+
+### Sovereignty — Private, Local-First AI Research
+
+Sensitive AI safety and policy work should not pass through a vendor server. AIR Office keeps collections, notes, and review records on your own disk, with per-request model choice and an audited build.
+
+**Your work stays on your disk:** collections, notes, chat history, review records are files on your own machine; no account, no server holding a copy.
+
+**Embedded AI harness safety (four settings):**
+- You choose the model each time: local model on your hardware (request never leaves) or hosted provider under your own key (OpenAI, Anthropic, or other endpoint).
+- You approve what runs: in Settings and chat decide which tools may act, whether a change waits for approval.
+- You grant access folder by folder: connecting a folder authorizes that folder only; disconnecting does not delete files.
+- You can take it all with you: notes, conversations, whole workspaces save in readable formats.
+
+**Comparison vs hosted workspaces:**
+
+| Records live | Your machine | Notion cloud servers | Microsoft cloud, tenant-bound |
+| Model choice | Local endpoint or your own keys | Notion's integrated AI | Microsoft-managed |
+| Standards preloaded | EU AI Act, NIST AI RMF, NIST GenAI Profile, OECD AI Principles | None | None |
+| Review workflows | Policy Auditing, Quality Improvement, Meta-Evaluation | Not built in | Not built in |
+
+**Standards arrive with their edition:** reference collections for EU AI Act, NIST AI Risk Management Framework, NIST Generative AI Profile, OECD AI Principles ship with the workspace, each recording edition and source. Companion collections for development/evaluation: UN SDG goals, OECD-DAC evaluation, UNDP digital public infrastructure guidance.
+
+**Security checked, not assumed:** every release passes through five checks (a check that did not finish counts as failure):
+- TruffleHog: finds leaked secrets and credentials.
+- Trivy: finds vulnerable dependencies and misconfiguration.
+- Semgrep: scans our own source for risky patterns.
+- CodeQL: runs deep semantic analysis over the codebase.
+- SkillSpector: evaluates the Lab skills that ship with the app.
+
+**Sovereignty doc:** https://github.com/gyrogovernance/air-office/blob/main/docs/sovereignty.md
+
+## Exodus Page
+
+**Planetary-Scale Operation for Active Existential Risk Mitigation.**
+
+**High Risks Triggered.** Economic Empowerment for Resilience to Active Existential Risks.
+
+Economic disempowerment from misuse of transformative AI (TAI) amplifies existential risk by concentrating power, eroding trust, and limiting people's capacity to prevent harm. Exodus is a planetary-scale operation for addressing active existential risks through the Moments Economy: a science-backed governance framework for unconditional high income and uniform power distribution.
+
+### Exit Strategy Triggers
+
+From gradual harm to existential risk. Poverty, unemployment, misinformation, and ecological degradation already threaten human lives, livelihoods, and the conditions for survival. Economic inequality concentrates power and deprives people of the resources to protect themselves, their communities, and their environment. Misuse of AI and automated systems intensifies these harms, expanding the scale of manipulation, displacement, and control. Competition for economic and geopolitical advantage increases the pressure for irresponsible deployment.
+
+**Supporting sources:**
+- MIT — AI Incident Tracker: https://airisk.mit.edu/ai-incident-tracker
+- World Bank — AI & Power Concentration: https://www.worldbank.org/en/publication/wdr2026
+- UN — Economic Insecurity & Inequality: https://desapublications.un.org/publications/world-social-report-2025-new-policy-consensus-accelerate-social-progress
+- ILO — Generative AI and Jobs: https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure
+- IEA — Energy and AI: https://www.iea.org/reports/energy-and-ai/executive-summary
+- WHO — Inequality & Human Health: https://www.who.int/publications/i/item/9789240107588
+
+**Economic Empowerment as Risk Mitigation:** economic security and shared power provide the foundation for human capacity building: strengthening people's ability to meet their needs, make informed decisions, and prevent harm. Addressing the economic conditions behind these interconnected crises is fundamental to mitigating both ongoing harm and existential risk.
+
+### The Promised Land
+
+Humanity's departure from our old, oppressive economic system into abundance. Economic inequality must end, as it leads to crimes against humanity and our planet.
+
+Through Exodus, we initiate a planetary-scale operation to address active existential risks through the Moments Economy: a science-backed governance framework for uniform power distribution, supported by the issuance of a globally verifiable economic medium based on the atomic frequency (caesium standard). The medium has a fixed issuance capacity of 794 Septillion Units (7.94 × 10²⁶), with each Unit defined as 1 international dollar (int$) in value. Settlement integrity rests on replayable moment receipts that any party can check under the public transition rule, including on ordinary smartphones.
+
+### Moments Economy
+
+Through the **Common Source Moment (CSM)**, we abolish scarcity as the organizing principle of economic exchange, using a medium physically derived from a constantly abundant measure.
+
+Governance is the distributed exercise of Authority and Agency across providers and receivers under shared rules, with uniform power distribution as the measurable aim. Registries, banks, fiscal hosts, and community stewards can contribute administration when available. Economic participation centres on attentiveness instead of attention: the care people bring to their responsibilities, communities, and shared resources.
+
+**Globally Verifiable Abundance:**
+- **Unconditional High Income** — 240 int$ / day: a baseline of 240 int$ per day for every recognised person, allocated through registration under published eligibility rules.
+- **1.12 Trillion Years of Capacity** — 7.94 × 10²⁶ Units: global UHI is supported over a timescale that makes exhaustion operationally irrelevant. An adversary would need to issue 11.2 billion times the global annual UHI to consume just 1% of the total capacity.
+- **Globally Verifiable by any Smartphone** — Atomic frequency: the most widely distributed and relied-upon high-capacity medium in human history. Every time a device uses GPS or syncs its clock over the internet, it relies on this constant.
+
+**Technical Infrastructure:**
+- ⚙️ **Kernel** — open-source deterministic system for issuance and verification.
+- 🚛 **Logistics** — protocols for work, salaries, funding, and shared administration.
+- 📜 **Genealogies** — AI-empowered replayable histories of participation and review.
+- 🧾 **Receipts** — QR-coded claims anyone can check on ordinary devices.
+- 💳 **Wallet** — civic interface for identification, purchasing, and coordination.
+
+**Documentation:** https://github.com/gyrogovernance/superintelligence#moments-economy
+
+### Join us
+
+Everyone is welcome. Join form on the page; all communications handled under the Privacy Policy: https://gyrogovernance.com/privacy-policy
+
+**Share:** the page includes share buttons to spread the message with family and community.
+
+**Website**: https://gyrogovernance.com/exodus
 
 ## GitHub Page Content
 

@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import GitHubIcon from "@/components/icons/GitHubIcon";
 import ExternalLinkIcon from "@/components/icons/ExternalLinkIcon";
-import LinkedInIcon from "@/components/icons/LinkedInIcon";
+import SubstackIcon from "@/components/icons/SubstackIcon";
 import GooglePreferredSourceButton from "@/components/GooglePreferredSourceButton";
 import NotionIcon from "@/components/icons/NotionIcon";
 import SpotifyIcon from "@/components/icons/SpotifyIcon";
@@ -279,14 +279,14 @@ export default function Home() {
             className="flex items-center justify-center gap-2 p-4 rounded-xl border border-purple-500/30 bg-gradient-to-br from-purple-500/10 to-indigo-500/20 hover:from-purple-500/20 hover:to-indigo-500/30 hover:border-purple-500/50 transition-all duration-200 group"
             aria-label="Read THM report: Claude Fable 5 System Prompt (Anthropic)"
           >
-            <span className="text-lg font-bold text-foreground transition-colors">Claude Fable 5</span>
+            <span className="text-lg font-bold text-foreground transition-colors">Claude Fable</span>
           </Link>
           <Link
             href="/articles/gpt-5-6-sol_thm-report"
             className="flex items-center justify-center gap-2 p-4 rounded-xl border border-green-500/30 bg-gradient-to-br from-green-500/10 to-emerald-500/20 hover:from-green-500/20 hover:to-emerald-500/30 hover:border-green-500/50 transition-all duration-200 group"
             aria-label="Read THM report: GPT-5.6 Sol System Prompt (OpenAI)"
           >
-            <span className="text-lg font-bold text-foreground transition-colors">ChatGPT 5.6 Sol</span>
+            <span className="text-lg font-bold text-foreground transition-colors">ChatGPT Sol</span>
           </Link>
         </div>
       </div>
@@ -1639,17 +1639,17 @@ export default function Home() {
                 <div className="flex-1 text-center sm:text-left">
                   <h4 className="text-xl font-semibold text-foreground mb-3">The Walk</h4>
                   <p className="text-foreground-secondary mb-4">
-                    A Journey of Self-Discovery, Augmented Intelligence (AI) & Good Governance. One step at a time. Weekly insights on AI adoption, alignment, and ethical governance.
+                    A Journey of Self-Discovery, Augmented Intelligence (AI) & Good Governance. One step at a time. Insights on AI adoption, alignment, and ethical governance.
                   </p>
                   <a
-                    href="https://www.linkedin.com/newsletters/the-walk-7115036597602967553/"
+                    href="https://korompilias.substack.com/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium rounded-full transition-colors duration-300"
-                    aria-label="Read The Walk newsletter on LinkedIn (opens in new tab)"
+                    aria-label="Read The Walk newsletter on Substack (opens in new tab)"
                   >
-                    <LinkedInIcon className="w-4 h-4 mr-2" />
-                    LinkedIn Newsletter
+                    <SubstackIcon className="w-4 h-4 mr-2" />
+                    Substack Newsletter
                   </a>
                 </div>
               </div>
