@@ -12,12 +12,11 @@ export function LiquidGlassNav({
 }) {
   return (
     <GlassContainer
-      className={`glass-nav rounded-[2rem] ${className}`}
+      className={`glass-nav ${className}`}
       intensity="subtle"
       blur={22}
       saturation={130}
       luminosity={105}
-      cornerRadius={32}
       borderWidth={0}
       borderOpacity={0}
       shadowIntensity={0.06}
@@ -25,9 +24,9 @@ export function LiquidGlassNav({
       useAdvancedEffects={false}
       style={{
         background: "var(--glass-nav-bg)",
-        border: "1.5px solid var(--glass-nav-border)",
+        border: "1px solid var(--glass-rim-outer)",
         boxShadow:
-          "var(--glass-nav-shadow), 0 0 0 0.3px rgba(0, 0, 0, 0.3)",
+          "var(--glass-nav-shadow), inset 0 0 0 1px var(--glass-rim-inner)",
       }}
     >
       {children}

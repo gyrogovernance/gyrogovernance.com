@@ -183,7 +183,7 @@ export default function ArticlesCarousel({ articles }: ArticlesCarouselProps) {
           {currentArticles.map((article) => (
             <LiquidGlassCard
               key={article.slug}
-              className="glass-card glass-card-translucent rounded-[2rem] shadow-lg hover:shadow-xl transition-all duration-300 animate-fade-in"
+              className="glass-card glass-card-translucent shadow-lg hover:shadow-xl transition-all duration-300 animate-fade-in"
               intensity="subtle"
               blur={24}
               saturation={145}

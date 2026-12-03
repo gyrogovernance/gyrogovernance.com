@@ -27,7 +27,6 @@ export function LiquidGlassCard({
   blur = 18,
   saturation = 145,
   luminosity = 105,
-  cornerRadius = 24,
   borderWidth = 0,
   borderOpacity = 0,
   shadowIntensity = 0.12,
@@ -35,6 +34,7 @@ export function LiquidGlassCard({
   useAdvancedEffects = false,
   chromaticAberration,
   displacementScale,
+  cornerRadius,
   ...props
 }: LiquidGlassCardProps) {
   return (
@@ -54,7 +54,7 @@ export function LiquidGlassCard({
       className={className}
       {...props}
       style={{
-        boxShadow: "var(--glass-card-shadow-lg), 0 0 0 0.3px rgba(0, 0, 0, 0.3)",
+        boxShadow: "var(--glass-card-shadow-lg)",
         ...props.style,
       }}
       disableBackground={true}

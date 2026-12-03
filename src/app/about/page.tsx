@@ -128,7 +128,7 @@ export default function About() {
           </h1>
         </header>
 
-        <LiquidGlassCard className="glass-card glass-card-indigo rounded-[2rem] shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-blue shadow-2xl">
           <div className="p-7">
             <p className="text-foreground-primary mb-4 leading-relaxed text-xl font-semibold">
               <strong>Gyro Governance</strong> is an independent research lab founded in 2018, focusing on artificial intelligence alignment, evaluation, and governance.
@@ -217,7 +217,7 @@ export default function About() {
           </div>
         </LiquidGlassCard>
 
-        <LiquidGlassCard className="glass-card glass-card-amber rounded-[2rem] shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-blue shadow-2xl">
           <div className="p-7">
           <div className="flex items-center gap-3 mb-6">
             <span className="h-2 w-2 rounded-full bg-classic-pink" />
@@ -239,7 +239,7 @@ export default function About() {
           </div>
         </LiquidGlassCard>
 
-        <LiquidGlassCard className="glass-card glass-card-purple rounded-[2rem] shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-blue shadow-2xl">
           <div className="p-7">
           <div className="flex items-center gap-3 mb-6">
             <span className="h-2 w-2 rounded-full bg-classic-blue" />

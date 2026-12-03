@@ -72,13 +72,13 @@ export default function ProgramsDropdown() {
         role="menu"
         aria-label="Programs"
       >
-        <div className="min-w-[11rem] rounded-xl border border-border bg-bg-surface/95 backdrop-blur-md shadow-lg py-1">
+        <div className="min-w-[11rem] rounded-xl border border-border bg-bg-surface/95 backdrop-blur-md shadow-lg p-1">
           {PROGRAMS.map((program) => (
             <Link
               key={program.href}
               href={program.href}
               role="menuitem"
-              className="block px-4 py-2.5 text-sm font-bold text-foreground-secondary hover:text-classic-blue hover:bg-classic-blue/10 transition-colors duration-150"
+              className="block px-4 py-2.5 text-sm font-medium text-foreground-secondary hover:text-classic-blue hover:bg-classic-blue/10 rounded-md transition-colors duration-150"
               aria-label={program.ariaLabel}
               onClick={() => setOpen(false)}
             >

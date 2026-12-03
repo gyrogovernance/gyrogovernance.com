@@ -26,7 +26,7 @@ export const useLiquidGlass = (props: GlassStyleProps): LiquidGlassEffect => {
     blur = 20,
     saturation = 180,
     luminosity = 100,
-    cornerRadius = 24,
+    cornerRadius,
     borderWidth = 1,
     borderOpacity = 0.3,
     shadowIntensity = 0.2,
@@ -228,7 +228,9 @@ export const useLiquidGlass = (props: GlassStyleProps): LiquidGlassEffect => {
         contrast(${100 + fresnelReflectance * 10}%)
       `.trim(),
       border: `${borderWidth}px solid rgba(255, 255, 255, ${borderOpacity + fresnelReflectance * 0.2})`,
-      borderRadius: `${cornerRadius}px`,
+      // Omitted when not explicitly requested, so the surface's class owns
+      // its geometry instead of an inline default overriding it.
+      ...(cornerRadius === undefined ? {} : { borderRadius: `${cornerRadius}px` }),
       boxShadow: shadows.join(', '),
       transform: 'translateZ(0)', // GPU acceleration
       willChange: 'transform, filter',

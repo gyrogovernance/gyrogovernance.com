@@ -294,7 +294,7 @@ export default function RootLayout({
                       href="https://github.com/gyrogovernance"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="github-cta-button hidden sm:inline-flex items-center ml-auto mr-2 md:mr-0 bg-linear-45 from-blue-500 via-purple-500 to-pink-500 hover:from-blue-600 hover:via-purple-600 hover:to-pink-600 text-white px-6 py-2 rounded-full text-sm font-medium transition-all duration-200 shadow-lg hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-blue-400/50"
+                      className="btn btn-secondary btn-sm hidden sm:inline-flex ml-auto mr-2 md:mr-0"
                       aria-label="Visit Gyro Governance GitHub organization (opens in new tab)"
                     >
                       <GitHubIcon className="w-4 h-4 mr-2" />

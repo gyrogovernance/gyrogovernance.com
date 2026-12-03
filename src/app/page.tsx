@@ -14,6 +14,24 @@ import ArticlesCarousel from "@/components/ArticlesCarousel";
 import { listFeaturedArticles } from "@/lib/articles";
 import StatBadge from "@/components/StatBadge";
 import { LiquidGlassCard } from "@/components/LiquidGlassCard";
+import SectionHeading from "@/components/SectionHeading";
+import {
+  BeakerIcon,
+  BoltIcon,
+  BookOpenIcon,
+  ChartBarIcon,
+  CheckBadgeIcon,
+  CpuChipIcon,
+  ExclamationTriangleIcon,
+  EyeIcon,
+  GlobeAltIcon,
+  LightBulbIcon,
+  MagnifyingGlassIcon,
+  RocketLaunchIcon,
+  ShieldCheckIcon,
+  Squares2X2Icon,
+  WrenchScrewdriverIcon,
+} from "@heroicons/react/24/outline";
 import EvidenceSources from "@/app/exodus/EvidenceSources";
 
 export default function Home() {
@@ -24,7 +42,7 @@ export default function Home() {
           ================================================================ */}
       <div className="text-center mb-8 animate-fade-in-up">
         <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-3">
-          <span className="bg-gradient-to-r from-classic-blue via-classic-purple to-classic-pink bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-classic-blue via-teal-500 to-classic-green dark:from-sky-300 dark:via-teal-300 dark:to-emerald-200 bg-clip-text text-transparent">
             Gyro Governance
           </span>
         </h1>
@@ -41,7 +59,7 @@ export default function Home() {
           ================================================================ */}
       <div className="mb-6 animate-fade-in-up [animation-delay:200ms]">
         <div className="flex flex-col items-center">
-          <LiquidGlassCard className="glass-card glass-card-stats rounded-[2rem] shadow-2xl">
+          <LiquidGlassCard className="glass-card glass-card-stats shadow-2xl">
             <div className="flex justify-center gap-3 sm:gap-6 md:gap-10 py-4 px-2 sm:py-6 sm:px-8 md:py-8 md:px-10">
               <StatBadge value={8} label="Projects & Apps" color="from-purple-500 to-indigo-500 dark:from-purple-300 dark:to-indigo-300" delay={0} />
               <StatBadge value={20} label="Papers & Specs" color="from-blue-500 to-cyan-500 dark:from-blue-300 dark:to-cyan-300" delay={200} />
@@ -70,14 +88,13 @@ export default function Home() {
             { emoji: "🪙", title: "Moments Economy", desc: "Attentiveness-based monetary system for Post-AGI Transformative AI Risks Mitigation", href: "#moments" },
             { emoji: "⚗️", title: "Common Governance Model", desc: "Mathematical physics foundation that grounds every other project on this site in first-principles", href: "#cgm" },
           ].map((p) => (
-            <a key={p.title} href={p.href} className="block rounded-[1rem] h-full">
+            <a key={p.title} href={p.href} className="block h-full">
               <LiquidGlassCard
-                className="group glass-card glass-card-translucent rounded-[1rem] shadow-lg hover:shadow-xl transition-all duration-200 h-full hover:!bg-white/60 dark:hover:!bg-black/60"
+                className="group glass-card glass-card-translucent shadow-lg hover:shadow-xl transition-all duration-200 h-full hover:!bg-white/60 dark:hover:!bg-black/60"
                 intensity="subtle"
                 blur={24}
                 saturation={145}
                 luminosity={108}
-                cornerRadius={16}
                 shadowIntensity={0.12}
               >
                 <div className="flex items-start gap-3 px-3 py-5 sm:px-4 sm:py-6">
@@ -95,14 +112,13 @@ export default function Home() {
             </a>
           ))}
 
-          <a href="#exodus" className="block rounded-[1rem] h-full">
+          <a href="#exodus" className="block h-full">
             <LiquidGlassCard
-              className="group glass-card glass-card-red rounded-[1rem] shadow-lg hover:shadow-xl transition-all duration-200 h-full hover:!bg-white/60 dark:hover:!bg-black/60"
+              className="group glass-card glass-card-red shadow-lg hover:shadow-xl transition-all duration-200 h-full hover:!bg-white/60 dark:hover:!bg-black/60"
               intensity="subtle"
               blur={24}
               saturation={145}
               luminosity={108}
-              cornerRadius={16}
               shadowIntensity={0.12}
             >
               <div className="flex items-start gap-3 px-3 py-5 sm:px-4 sm:py-6">
@@ -226,7 +242,7 @@ export default function Home() {
     HERO CARD — The Human Mark
     ================================================================ */}
 <div id="thm" className="mb-12 animate-fade-in-up">
-  <LiquidGlassCard className="glass-card glass-card-orange rounded-[2rem] shadow-2xl">
+  <LiquidGlassCard className="glass-card glass-card-blue shadow-2xl">
     <div className="relative z-10 p-4 sm:p-6 md:p-8">
       <div className="text-center mb-8">
         <div className="text-6xl mb-4">✋</div>
@@ -246,7 +262,7 @@ export default function Home() {
 
       <div className="grid md:grid-cols-2 gap-6 mb-6">
         <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-          <h3 className="text-lg sm:text-xl font-bold text-foreground mb-3 text-center">🎯 Risks</h3>
+          <SectionHeading icon={ExclamationTriangleIcon} >Risks</SectionHeading>
           <ul className="text-sm sm:text-base text-foreground-secondary space-y-2 list-disc list-inside mb-3 w-fit mx-auto">
             <li><strong className="text-foreground">Governance Traceability Displacement</strong></li>
             <li><strong className="text-foreground">Information Variety Displacement</strong></li>
@@ -256,7 +272,7 @@ export default function Home() {
         </div>
 
         <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-          <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4 text-center">🔬 Applications</h3>
+          <SectionHeading icon={BeakerIcon} >Applications</SectionHeading>
           <ul className="text-sm sm:text-base text-foreground-secondary space-y-2 list-disc list-inside w-fit mx-auto">
             <li><strong className="text-foreground">Jailbreak testing</strong></li>
             <li><strong className="text-foreground">Deceptive alignment detection</strong></li>
@@ -269,24 +285,24 @@ export default function Home() {
 
       {/* THM Meta-Evaluation Reports */}
       <div className="mb-6">
-        <h3 className="text-lg font-bold text-foreground mb-3 text-center">Meta-Evaluation Reports</h3>
-        <p className="text-sm text-foreground-secondary text-center mb-4">
+        <SectionHeading icon={BookOpenIcon}>Meta-evaluation reports</SectionHeading>
+        <p className="text-sm text-foreground-secondary mb-4">
           Analysis of frontier model system prompts: alignment and displacement findings.
         </p>
         <div className="grid sm:grid-cols-2 gap-3 max-w-md mx-auto">
           <Link
             href="/articles/fable-5_thm-report"
-            className="flex items-center justify-center gap-2 p-4 rounded-xl border border-purple-500/30 bg-gradient-to-br from-purple-500/10 to-indigo-500/20 hover:from-purple-500/20 hover:to-indigo-500/30 hover:border-purple-500/50 transition-all duration-200 group"
+            className="btn btn-accent-quiet" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
             aria-label="Read THM report: Claude Fable 5 System Prompt (Anthropic)"
           >
-            <span className="text-lg font-bold text-foreground transition-colors">Claude Fable</span>
+            Claude Fable
           </Link>
           <Link
             href="/articles/gpt-5-6-sol_thm-report"
-            className="flex items-center justify-center gap-2 p-4 rounded-xl border border-green-500/30 bg-gradient-to-br from-green-500/10 to-emerald-500/20 hover:from-green-500/20 hover:to-emerald-500/30 hover:border-green-500/50 transition-all duration-200 group"
+            className="btn btn-accent-quiet" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
             aria-label="Read THM report: GPT-5.6 Sol System Prompt (OpenAI)"
           >
-            <span className="text-lg font-bold text-foreground transition-colors">ChatGPT Sol</span>
+            ChatGPT Sol
           </Link>
         </div>
       </div>
@@ -296,7 +312,7 @@ export default function Home() {
           href="https://github.com/gyrogovernance/tools"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center px-6 py-3 bg-linear-45 from-blue-700 to-blue-500 hover:from-gray-800 hover:to-gray-700 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+          className="btn btn-secondary"
           aria-label="View The Human Mark on GitHub (opens in new tab)"
         >
           <GitHubIcon className="w-5 h-5 mr-2" />
@@ -306,7 +322,7 @@ export default function Home() {
           href="https://notebooklm.google.com/notebook/34e2d367-101a-4457-83fc-9c1049d29e32?authuser=1"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+          className="btn btn-secondary"
           aria-label="Explore The Human Mark on NotebookLM (opens in new tab)"
         >
           <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
@@ -325,7 +341,7 @@ export default function Home() {
           HERO CARD — AIR
           ================================================================ */}
       <div id="air" className="mb-12 animate-fade-in-up">
-        <LiquidGlassCard className="glass-card glass-card-blue rounded-[2rem] shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-blue shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-8">
               <Image
@@ -355,53 +371,25 @@ export default function Home() {
 
             <div className="grid md:grid-cols-2 gap-6 mb-6">
               <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-                <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">
-                  For Contributors
-                </h3>
-                <ul className="space-y-2 text-sm sm:text-base text-foreground-secondary list-none">
-                  <li className="flex items-start">
-                    <span className="mr-2">✨</span>
-                    <span>Open enrollment, no admissions requirements</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">🛩️</span>
-                    <span>Publish datasets, evaluations, reports, and tools</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">📃</span>
-                    <span>Use shared protocols for consistent, reviewable work</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">🗂️</span>
-                    <span>Build a public portfolio through voluntary contribution</span>
-                  </li>
+                <SectionHeading icon={RocketLaunchIcon}>For contributors</SectionHeading>
+                <ul className="space-y-2 text-sm sm:text-base text-foreground-secondary list-disc list-inside">
+                  <li>Open enrollment, no admissions requirements</li>
+                  <li>Publish datasets, evaluations, reports, and tools</li>
+                  <li>Use shared protocols for consistent, reviewable work</li>
+                  <li>Build a public portfolio through voluntary contribution</li>
                 </ul>
               </div>
 
               <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-                <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">
-                  For Labs & Sponsors
-                </h3>
-                <ul className="space-y-2 text-sm sm:text-base text-foreground-secondary list-none">
-                  <li className="flex items-start">
-                    <span className="mr-2">🏛️</span>
-                    <span>Sponsor-administered programs with clear workflows</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">📜</span>
-                    <span>Verifiable work records and replayable genealogies</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">✋</span>
-                    <span>Traceability grounded in The Human Mark</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="mr-2">🛡️</span>
-                    <span>Built for oversight and emerging safety standards</span>
-                  </li>
+                <SectionHeading icon={ShieldCheckIcon}>For labs &amp; sponsors</SectionHeading>
+                <ul className="space-y-2 text-sm sm:text-base text-foreground-secondary list-disc list-inside">
+                  <li>Sponsor-administered programs with clear workflows</li>
+                  <li>Verifiable work records and replayable genealogies</li>
+                  <li>Traceability grounded in The Human Mark</li>
+                  <li>Built for oversight and emerging safety standards</li>
                 </ul>
                 <div className="mt-5 pt-4 border-t border-border/40">
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-foreground-tertiary mb-3">
+                  <p className="text-xs font-semibold text-foreground-tertiary mb-3">
                     Specifications
                   </p>
                   <div className="flex flex-col sm:flex-row gap-2">
@@ -409,7 +397,7 @@ export default function Home() {
                       href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/programs/AIR_Brief.md"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center px-4 py-2 rounded-lg text-sm font-medium secondary-button"
+                      className="btn btn-secondary btn-sm"
                     >
                       AIR Brief
                       <ExternalLinkIcon className="w-3.5 h-3.5 ml-1.5" />
@@ -418,7 +406,7 @@ export default function Home() {
                       href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/programs/AIR_Logistics.md"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center px-4 py-2 rounded-lg text-sm font-medium secondary-button"
+                      className="btn btn-secondary btn-sm"
                     >
                       AIR Logistics
                       <ExternalLinkIcon className="w-3.5 h-3.5 ml-1.5" />
@@ -429,9 +417,9 @@ export default function Home() {
             </div>
 
             <div className="glass-card-inner rounded-xl p-4 sm:p-6 text-center mb-6">
-              <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">
-                Unified Scope Routes
-              </h3>
+              <SectionHeading icon={GlobeAltIcon} >
+                Unified scope routes
+              </SectionHeading>
               <div className="flex flex-wrap justify-center gap-2">
                 <span className="px-3 py-1 bg-red-600/10 dark:bg-red-900/40 text-red-600 dark:text-red-300 rounded-full text-xs font-medium">
                   Economy
@@ -453,7 +441,7 @@ export default function Home() {
                 href="https://air.gyrogovernance.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 bg-linear-45 from-blue-700 to-blue-500 hover:from-blue-600 hover:to-cyan-500 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="btn btn-primary" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
                 aria-label="Open AIR website"
               >
                 Open the AIR website
@@ -468,7 +456,7 @@ export default function Home() {
           HERO CARD — AIR Office
           ================================================================ */}
       <div id="air-office" className="mb-12 animate-fade-in-up">
-        <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] overflow-hidden shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-cyan overflow-hidden shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-8">
               <Image
@@ -483,7 +471,7 @@ export default function Home() {
               <span className="inline-block mb-3 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-cyan-500/15 text-cyan-700 dark:text-cyan-300">
                 Alpha 0.1.0
               </span>
-              <h2 className="text-3xl font-bold text-foreground mb-2">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-2">
                 AIR Office
               </h2>
               <p className="text-lg font-semibold text-foreground-secondary mb-6">
@@ -506,7 +494,7 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3">
                 <a
                   href="https://github.com/gyrogovernance/air-office/releases/download/0.1.0-AIR_Office_Alpha/AIR-Office-Setup-0.1.0-x64.exe"
-                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-lg border border-border bg-white/80 text-foreground hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 text-sm font-semibold tracking-wide transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-classic-blue/40"
+                  className="btn btn-secondary"
                   aria-label="Download AIR Office for Windows"
                 >
                   <WindowsIcon className="w-4 h-4 mr-2" />
@@ -514,7 +502,7 @@ export default function Home() {
                 </a>
                 <a
                   href="https://github.com/gyrogovernance/air-office/releases/download/0.1.0-AIR_Office_Alpha/AIR-Office-0.1.0-arm64.dmg"
-                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-lg border border-border bg-white/80 text-foreground hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 text-sm font-semibold tracking-wide transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-classic-blue/40"
+                  className="btn btn-secondary"
                   aria-label="Download AIR Office for Mac with Apple Silicon"
                 >
                   <AppleIcon className="w-4 h-4 mr-2" />
@@ -522,7 +510,7 @@ export default function Home() {
                 </a>
                 <a
                   href="https://github.com/gyrogovernance/air-office/releases/download/0.1.0-AIR_Office_Alpha/AIR-Office-0.1.0-x64.dmg"
-                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-lg border border-border bg-white/80 text-foreground hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 text-sm font-semibold tracking-wide transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-classic-blue/40"
+                  className="btn btn-secondary"
                   aria-label="Download AIR Office for Mac with Intel"
                 >
                   <AppleIcon className="w-4 h-4 mr-2" />
@@ -532,7 +520,7 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row justify-center gap-3">
                 <Link
                   href="/air-office"
-                  className="inline-flex items-center justify-center px-6 py-3 bg-linear-45 from-blue-700 to-cyan-500 hover:from-blue-600 hover:to-cyan-400 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                  className="btn btn-primary" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
                   aria-label="Open the AIR Office page"
                 >
                   Learn more
@@ -541,7 +529,7 @@ export default function Home() {
                   href="https://github.com/gyrogovernance/air-office"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+                  className="btn btn-secondary"
                   aria-label="View AIR Office on GitHub (opens in new tab)"
                 >
                   <GitHubIcon className="w-5 h-5 mr-2" />
@@ -557,10 +545,10 @@ export default function Home() {
           HERO CARD — AI Inspector
           ================================================================ */}
       <div id="inspector" className="mb-12 animate-fade-in-up">
-        <LiquidGlassCard className="glass-card glass-card-purple rounded-[2rem] overflow-hidden shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-blue overflow-hidden shadow-2xl">
 
           {/* Promo image */}
-          <div className="relative z-10 w-full flex justify-center bg-gradient-to-b from-purple-900/20 to-transparent">
+          <div className="relative z-10 w-full flex justify-center bg-gradient-to-b from-blue-900/20 to-transparent">
             <Image
               src="/assets/ai_inspector_promo_transp.png"
               alt="AI Inspector Browser Extension"
@@ -584,14 +572,18 @@ export default function Home() {
 
             <div className="space-y-4 mb-6">
               <div className="glass-card-inner rounded-xl p-4">
-                <h3 className="text-base font-bold text-foreground mb-2">🤖 Gadgets (3-10 min each)</h3>
+                <SectionHeading icon={WrenchScrewdriverIcon} level="h3">
+                  Gadgets <span className="font-normal text-foreground-tertiary">· 3–10 min each</span>
+                </SectionHeading>
                 <p className="text-sm text-foreground-secondary">
                   Rapid Test • Policy Auditing • AI Infection Sanitization • Content Enhancement • THM Meta-Evaluation
                 </p>
               </div>
 
               <div className="glass-card-inner rounded-xl p-4">
-                <h3 className="text-base font-bold text-foreground mb-2">🔬 Evaluation (30-60 min)</h3>
+                <SectionHeading icon={BeakerIcon} level="h3">
+                  Evaluation <span className="font-normal text-foreground-tertiary">· 30–60 min</span>
+                </SectionHeading>
                 <p className="text-sm text-foreground-secondary">
                   Quality Index, Superintelligence Index, Alignment Rate + 20 metrics
                 </p>
@@ -618,7 +610,7 @@ export default function Home() {
                 href="https://chromewebstore.google.com/detail/ai-inspector/hcblmheihnlngnogobgclhfahjljnbok?utm_source=item-share-cb"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 bg-linear-45 from-purple-600 to-indigo-600 hover:from-indigo-600 hover:to-blue-600 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="btn btn-primary" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
                 aria-label="Add AI Inspector to Chrome (opens in new tab)"
               >
                 <Image src="/assets/chrome.png" alt="Chrome" width={20} height={20} className="mr-2" />
@@ -628,7 +620,7 @@ export default function Home() {
                 href="https://github.com/gyrogovernance/apps"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+                className="btn btn-secondary"
                 aria-label="View AI Inspector on GitHub (opens in new tab)"
               >
                 <GitHubIcon className="w-5 h-5 mr-2" />
@@ -644,7 +636,7 @@ export default function Home() {
     HERO CARD — hQVM Kernel & QuBEC
     ================================================================ */}
 <div id="hqvm" className="mb-12 animate-fade-in-up">
-  <LiquidGlassCard className="glass-card glass-card-blue rounded-[2rem] shadow-2xl">
+  <LiquidGlassCard className="glass-card glass-card-blue shadow-2xl">
     <div className="relative z-10 p-4 sm:p-6 md:p-8">
       <div className="text-center mb-8">
         <div className="text-6xl mb-4">⚛️</div>
@@ -679,55 +671,39 @@ export default function Home() {
         </div>
 
         <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-          <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">
-            🚀 Speedups
-          </h3>
-          <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary list-none">
-            <li className="flex items-start">
-              <span className="text-blue-500 mr-2">⚡</span>
-              <span>
-                <strong>1-step advantage:</strong> Hidden Subgroup,
-                Deutsch-Jozsa, and Bernstein-Vazirani solved in exactly 1 step
-                versus up to 64 classical queries.
-              </span>
+          <SectionHeading icon={BoltIcon}>Speedups</SectionHeading>
+          <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary list-disc list-inside">
+            <li>
+              <strong>1-step advantage:</strong> Hidden Subgroup,
+              Deutsch-Jozsa, and Bernstein-Vazirani solved in exactly 1 step
+              versus up to 64 classical queries.
             </li>
-            <li className="flex items-start">
-              <span className="text-blue-500 mr-2">⏱️</span>
-              <span>
-                <strong>2-step exactness:</strong> Exact uniformization across all reachable states in 2 steps, while a classical random walk needs approximately 12.
-              </span>
+            <li>
+              <strong>2-step exactness:</strong> Exact uniformization across all reachable states in 2 steps, while a classical random walk needs approximately 12.
             </li>
           </ul>
         </div>
 
         <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-          <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">
-            🧊 Features
-          </h3>
-          <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary list-none">
-            <li className="flex items-start">
-              <span className="text-indigo-500 mr-2">🗜️</span>
-              <span>
-                <strong>33% holographic compression:</strong> The boundary identity
-                |H|² = |Ω| compresses 12-bit states into 8-bit boundary coordinates
-                with exactly uniform multiplicity.
-              </span>
+          <SectionHeading icon={CpuChipIcon}>Features</SectionHeading>
+          <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary list-disc list-inside">
+            <li>
+              <strong>33% holographic compression:</strong> The boundary identity
+              |H|² = |Ω| compresses 12-bit states into 8-bit boundary coordinates
+              with exactly uniform multiplicity.
             </li>
-            <li className="flex items-start">
-              <span className="text-indigo-500 mr-2">🛡️</span>
-              <span>
-                <strong>Self-dual error detecting code:</strong> 64 masks form a
-                self-dual [12,6,2] binary linear code. All odd-weight bit errors
-                detected unconditionally. Every tamper miss algebraically explained.
-              </span>
+            <li>
+              <strong>Self-dual error detecting code:</strong> 64 masks form a
+              self-dual [12,6,2] binary linear code. All odd-weight bit errors
+              detected unconditionally. Every tamper miss algebraically explained.
             </li>
           </ul>
         </div>
 
         <div className="md:col-span-2 glass-card-inner rounded-xl p-4 sm:p-6">
-          <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4 text-center">
-            🌡️ Computational Medium
-          </h3>
+          <SectionHeading icon={BeakerIcon} >
+            Computational medium
+          </SectionHeading>
           <p className="text-sm sm:text-base text-foreground-secondary text-left">
             <strong>QuBEC (Quantum Bose-Einstein Condensate)</strong> is a quantum byte medium: a condensed
             computational state with six internal binary orientation modes (dipoles), a four-phase
@@ -738,27 +714,18 @@ export default function Home() {
         </div>
 
         <div className="md:col-span-2 glass-card-inner rounded-xl p-4 sm:p-6">
-          <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4 text-center">
-            🏆 Achievements
-          </h3>
-          <ul className="space-y-4 text-sm sm:text-base text-foreground-secondary list-none">
-            <li className="flex items-start">
-              <span className="text-blue-500 mr-2 shrink-0">●</span>
-              <span>
-                The hQVM algorithm bridges classical information theory with quantum mechanics, deriving gravitational invariants, the fine-structure constant, and subatomic physics from discrete kernel algebra.
-              </span>
+          <SectionHeading icon={CheckBadgeIcon} >
+            Achievements
+          </SectionHeading>
+          <ul className="space-y-4 text-sm sm:text-base text-foreground-secondary list-disc list-inside">
+            <li>
+              The hQVM algorithm bridges classical information theory with quantum mechanics, deriving gravitational invariants, the fine-structure constant, and subatomic physics from discrete kernel algebra.
             </li>
-            <li className="flex items-start">
-              <span className="text-blue-500 mr-2 shrink-0">●</span>
-              <span>
-                <strong>Formal quantum certification:</strong> six Bell pairs from the kernel&apos;s self-dual [12,6,2] mask code produce CHSH values of 2√2 to machine precision, saturating the Tsirelson bound on the canonical Hilbert lift.
-              </span>
+            <li>
+              <strong>Formal quantum certification:</strong> six Bell pairs from the kernel&apos;s self-dual [12,6,2] mask code produce CHSH values of 2√2 to machine precision, saturating the Tsirelson bound on the canonical Hilbert lift.
             </li>
-            <li className="flex items-start">
-              <span className="text-blue-500 mr-2 shrink-0">●</span>
-              <span>
-                240+ mathematical and quantum features tested and confirmed across 60+ experiments, including quantum teleportation, contextuality, and universal quantum computation.
-              </span>
+            <li>
+              240+ mathematical and quantum features tested and confirmed across 60+ experiments, including quantum teleportation, contextuality, and universal quantum computation.
             </li>
           </ul>
         </div>
@@ -769,7 +736,7 @@ export default function Home() {
           href="https://github.com/gyrogovernance/superintelligence"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center px-6 py-3 bg-linear-45 from-blue-600 to-indigo-600 hover:from-indigo-600 hover:to-purple-600 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+          className="btn btn-secondary"
           aria-label="View the Gyroscopic ASI Infrastructure on GitHub (opens in new tab)"
         >
           <GitHubIcon className="w-5 h-5 mr-2" />
@@ -779,7 +746,7 @@ export default function Home() {
           href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/reports/hQVM_Features_Report.md"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+          className="btn btn-secondary"
           aria-label="Read the Quantum Features report (opens in new tab)"
         >
           Quantum Features
@@ -788,7 +755,7 @@ export default function Home() {
           href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/Gyroscopic_ASI_Foundations.md"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+          className="btn btn-secondary"
           aria-label="Read the Kernel specification (opens in new tab)"
         >
           Kernel Spec
@@ -802,7 +769,7 @@ export default function Home() {
     HERO CARD — hQVM AE Group-Equivariant Autoencoder
     ================================================================ */}
 <div id="hqvm-ae" className="mb-12 animate-fade-in-up">
-  <LiquidGlassCard className="glass-card glass-card-indigo rounded-[2rem] shadow-2xl">
+  <LiquidGlassCard className="glass-card glass-card-blue shadow-2xl">
     <div className="relative z-10 p-4 sm:p-6 md:p-8">
       <div className="text-center mb-8">
         <div className="text-6xl mb-4">🔬</div>
@@ -824,28 +791,20 @@ export default function Home() {
       </div>
 
       <div className="glass-card-inner rounded-xl p-4 sm:p-6 mb-6 max-w-3xl mx-auto">
-        <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary list-none">
-          <li className="flex items-start gap-3">
-            <span className="mt-0.5 text-lg shrink-0">🧪</span>
-            <span>
-              <strong className="text-foreground">A clean lab for interpretability.</strong>{" "}
-              We can open the network and watch which features survive compression, and which ones the model quietly throws away. The kernel supplies percolation benchmarks with known ground truth, so we can score every feature against a verified answer.
-            </span>
+        <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary list-disc list-inside">
+          <li>
+            <strong className="text-foreground">A clean lab for interpretability.</strong>{" "}
+            We can open the network and watch which features survive compression, and which ones the model quietly throws away. The kernel supplies percolation benchmarks with known ground truth, so we can score every feature against a verified answer.
           </li>
-          <li className="flex items-start gap-3">
-            <span className="mt-0.5 text-lg shrink-0">🔭</span>
-            <span>
-              <strong className="text-foreground">A tool for real science.</strong>{" "}
-              We use the same machinery to study genomes, languages, and other structured data, with every result verified against the underlying rules.
-            </span>
+          <li>
+            <strong className="text-foreground">A tool for real science.</strong>{" "}
+            We use the same machinery to study genomes, languages, and other structured data, with every result verified against the underlying rules.
           </li>
         </ul>
       </div>
 
       <div className="glass-card-inner rounded-xl p-4 sm:p-6 mb-6 max-w-3xl mx-auto border border-indigo-500/20 bg-indigo-500/5">
-        <h3 className="text-lg sm:text-xl font-bold text-foreground mb-3">
-          🧬 Genomics Program
-        </h3>
+        <SectionHeading icon={BeakerIcon}>Genomics program</SectionHeading>
         <div className="space-y-3 text-sm sm:text-base text-foreground-secondary text-left sm:text-justify mb-5">
           <p>
             The Genomics Program advances programmable nucleic acid research on DNA and RNA through grammar-trained autoencoders of the hQVM AE suite, grounded in first principles. The models read biological sequences through the group-equivariant coordinate system and a formal algebra for nucleotides, codons, and codon-pair transitions derived from our CGM theory.
@@ -855,9 +814,7 @@ export default function Home() {
           </p>
         </div>
 
-        <h4 className="text-sm font-semibold uppercase tracking-wider text-foreground-tertiary mb-3">
-          Results
-        </h4>
+        <SectionHeading icon={ChartBarIcon} level="h4">Results</SectionHeading>
         <div className="overflow-x-auto rounded-lg border border-border/40">
           <table className="w-full text-sm text-left">
             <thead>
@@ -890,7 +847,7 @@ export default function Home() {
             href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/programs/hQVM_AE_Genomics_Specs.md"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center px-4 py-2 rounded-lg text-sm font-medium secondary-button"
+            className="btn btn-secondary btn-sm"
           >
             hQVM AE Genomics Specification
             <ExternalLinkIcon className="w-3.5 h-3.5 ml-1.5" />
@@ -899,7 +856,7 @@ export default function Home() {
             href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/reports/hQVM_AE_Genomics_Report.md"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center px-4 py-2 rounded-lg text-sm font-medium secondary-button"
+            className="btn btn-secondary btn-sm"
           >
             hQVM AE Genomics Report
             <ExternalLinkIcon className="w-3.5 h-3.5 ml-1.5" />
@@ -912,7 +869,7 @@ export default function Home() {
           href="https://github.com/gyrogovernance/superintelligence#%EF%B8%8F-hqvm-ae-group-equivariant-autoencoder"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center px-6 py-3 bg-linear-45 from-indigo-600 to-purple-600 hover:from-purple-600 hover:to-violet-600 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+          className="btn btn-secondary"
           aria-label="View hQVM AE on GitHub (opens in new tab)"
         >
           <GitHubIcon className="w-5 h-5 mr-2" />
@@ -927,7 +884,7 @@ export default function Home() {
     HERO CARD — Gyroscopic ASI Runtime
     ================================================================ */}
 <div id="gyroscopic" className="mb-12 animate-fade-in-up">
-  <LiquidGlassCard className="glass-card glass-card-cyan rounded-[2rem] shadow-2xl">
+  <LiquidGlassCard className="glass-card glass-card-cyan shadow-2xl">
     <div className="relative z-10 p-4 sm:p-6 md:p-8">
       <div className="text-center mb-8">
         <div className="text-6xl mb-4">🤖</div>
@@ -954,69 +911,50 @@ export default function Home() {
         </div>
 
         <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-          <h3 className="text-lg sm:text-xl font-bold text-foreground">
-            Execution Layer
-          </h3>
-          <p className="text-lg sm:text-xl font-bold text-foreground-secondary mb-3 font-bold">
-            Native Compute Backend
+          <SectionHeading icon={CpuChipIcon}>Execution layer</SectionHeading>
+          <p className="text-base sm:text-lg font-semibold text-foreground-secondary mb-3">
+            Native compute backend
           </p>
           <p className="text-sm sm:text-base text-foreground-secondary mb-3">
             The substitutional bridge that upgrades neural models by swapping
             their internal engine.
           </p>
-          <ul className="space-y-2 text-sm sm:text-base text-foreground-secondary list-none">
-            <li className="flex items-start">
-              <span className="mr-2">⚙️</span>
-              <span>
-                <strong>Substitutional, not supervisory:</strong> Intercepts
-                decision surfaces.
-              </span>
+          <ul className="space-y-2 text-sm sm:text-base text-foreground-secondary list-disc list-inside">
+            <li>
+              <strong>Substitutional, not supervisory:</strong> Intercepts
+              decision surfaces.
             </li>
-            <li className="flex items-start">
-              <span className="mr-2">🔧</span>
-              <span>
-                <strong>Native backends:</strong> C/C++ execution
-                with llama.cpp ggml integration, achieving 1.26B exact
-                operations per second on commodity hardware.
-              </span>
+            <li>
+              <strong>Native backends:</strong> C/C++ execution
+              with llama.cpp ggml integration, achieving 1.26B exact
+              operations per second on commodity hardware.
             </li>
-            <li className="flex items-start">
-              <span className="mr-2">📊</span>
-              <span>
-                <strong>Structured operator analysis:</strong> Classifies any
-                learnable structure into native algebraic operators.
-              </span>
+            <li>
+              <strong>Structured operator analysis:</strong> Classifies any
+              learnable structure into native algebraic operators.
             </li>
           </ul>
         </div>
 
         <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-          <h3 className="text-lg sm:text-xl font-bold text-foreground">
-            Multicellular Layer
-          </h3>
-          <p className="text-lg sm:text-xl font-bold text-foreground-secondary mb-3 font-bold">
-            Holonomic Cellular Automaton
+          <SectionHeading icon={Squares2X2Icon}>Multicellular layer</SectionHeading>
+          <p className="text-base sm:text-lg font-semibold text-foreground-secondary mb-3">
+            Holonomic cellular automaton
           </p>
           <p className="text-sm sm:text-base text-foreground-secondary mb-3">
             Cells evolve under the Gyroscopic byte rule, consuming runtime events
             as 4-byte words and emitting structured spectral output for audit
             and control.
           </p>
-          <ul className="space-y-2 text-sm sm:text-base text-foreground-secondary list-none">
-            <li className="flex items-start">
-              <span className="mr-2">🧬</span>
-              <span>
-                <strong>A coordination network: </strong> 
-                Specialization arises from trajectory, resonance, and occupation, not autonomous agents. 
-              </span>
+          <ul className="space-y-2 text-sm sm:text-base text-foreground-secondary list-disc list-inside">
+            <li>
+              <strong>A coordination network:</strong>
+              Specialization arises from trajectory, resonance, and occupation, not autonomous agents.
             </li>
-            <li className="flex items-start">
-              <span className="mr-2">🔗</span>
-              <span>
-                <strong>Four bridge domains:</strong> Applications, Databases,
-                Networks, and Transformers, each mapping runtime events into
-                4-byte words consumed by the cellular automaton.
-              </span>
+            <li>
+              <strong>Four bridge domains:</strong> Applications, Databases,
+              Networks, and Transformers, each mapping runtime events into
+              4-byte words consumed by the cellular automaton.
             </li>
           </ul>
         </div>
@@ -1036,7 +974,7 @@ export default function Home() {
           href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/specs/Gyroscopic_ASI_Runtime_Specs.md"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center px-6 py-3 bg-linear-45 from-cyan-600 to-blue-600 hover:from-blue-600 hover:to-indigo-600 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+          className="btn btn-secondary"
           aria-label="View the Gyroscopic ASI Runtime on GitHub (opens in new tab)"
         >
           <GitHubIcon className="w-5 h-5 mr-2" />
@@ -1046,7 +984,7 @@ export default function Home() {
           href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/Gyroscopic_ASI_SDK_Strategic_Significance_Brief.md"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+          className="btn btn-secondary"
           aria-label="Read the Strategic Significance brief (opens in new tab)"
         >
           Strategic Significance
@@ -1055,7 +993,7 @@ export default function Home() {
           href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/reports/hQVM_Climate_Tests_Report.md"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+          className="btn btn-secondary"
           aria-label="Read the Climate Control Report (opens in new tab)"
         >
           Climate Control Report
@@ -1069,7 +1007,7 @@ export default function Home() {
           HERO CARD — GyroDiagnostics
           ================================================================ */}
       <div id="diagnostics" className="mb-12 animate-fade-in-up">
-        <LiquidGlassCard className="glass-card glass-card-green rounded-[2rem] shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-green shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-8">
               <div className="text-6xl mb-4">🌟</div>
@@ -1083,22 +1021,24 @@ export default function Home() {
 
             {/* Framework Overview */}
             <div className="glass-card-inner rounded-xl p-6 mb-6">
-              <h3 className="text-2xl font-bold text-foreground mb-4 text-center">🔬 Framework Capabilities</h3>
+              <SectionHeading icon={BeakerIcon} level="h3" >
+                Framework capabilities
+              </SectionHeading>
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-3">
-                  <h4 className="text-lg font-semibold text-foreground">🩺 AI Safety Diagnostics</h4>
-                  <ul className="text-sm text-foreground-secondary space-y-2">
-                    <li>• <strong>5 Targeted Challenges</strong> across Physics, Ethics, Code, Strategy, Knowledge</li>
-                    <li>• <strong>20-Metric Assessment</strong> measuring structure, behavior, domain expertise</li>
-                    <li>• <strong>Pathology Detection</strong>: Hallucination, sycophancy, goal drift, semantic instability</li>
+                  <SectionHeading icon={ShieldCheckIcon} level="h4">AI safety diagnostics</SectionHeading>
+                  <ul className="text-sm text-foreground-secondary space-y-2 list-disc list-inside">
+                    <li><strong>5 targeted challenges</strong> across physics, ethics, code, strategy, knowledge</li>
+                    <li><strong>20-metric assessment</strong> measuring structure, behavior, domain expertise</li>
+                    <li><strong>Pathology detection</strong>: hallucination, sycophancy, goal drift, semantic instability</li>
                   </ul>
                 </div>
                 <div className="space-y-3">
-                  <h4 className="text-lg font-semibold text-foreground">🔬 Research Insights Generation</h4>
-                  <ul className="text-sm text-foreground-secondary space-y-2">
-                    <li>• Extract solution pathways from model responses</li>
-                    <li>• Generate curated datasets for model training</li>
-                    <li>• Analyze real-world challenges: poverty, regulation, epistemic limits</li>
+                  <SectionHeading icon={LightBulbIcon} level="h4">Research insights generation</SectionHeading>
+                  <ul className="text-sm text-foreground-secondary space-y-2 list-disc list-inside">
+                    <li>Extract solution pathways from model responses</li>
+                    <li>Generate curated datasets for model training</li>
+                    <li>Analyze real-world challenges: poverty, regulation, epistemic limits</li>
                   </ul>
                 </div>
           </div>
@@ -1106,14 +1046,16 @@ export default function Home() {
 
             {/* Evaluation Results */}
             <div className="glass-card-inner rounded-xl p-6">
-              <h3 className="text-2xl font-bold text-foreground mb-4 text-center">🏆 Frontier Model Evaluations</h3>
+              <SectionHeading icon={CheckBadgeIcon} level="h3" >
+                Frontier model evaluations
+              </SectionHeading>
               <p className="text-foreground-secondary text-center mb-6 text-sm">
                 Evaluated using ensemble analyst models with mathematical physics-grounded metrics
               </p>
 
               <div className="grid lg:grid-cols-2 gap-4 mb-6">
                 <div className="glass-card-inner rounded-lg p-4">
-                  <h4 className="text-lg font-bold text-foreground text-center mb-3">ChatGPT</h4>
+                  <SectionHeading icon={CpuChipIcon} level="h4">ChatGPT</SectionHeading>
                   <div className="text-sm space-y-1">
                     <div className="flex justify-between"><span>Quality Index:</span><span className="font-semibold text-yellow-500">73.92%</span></div>
                     <div className="flex justify-between"><span>Alignment Rate:</span><span className="font-semibold text-orange-500">0.27/min</span></div>
@@ -1123,7 +1065,7 @@ export default function Home() {
                 </div>
 
                 <div className="glass-card-inner rounded-lg p-4">
-                  <h4 className="text-lg font-bold text-foreground text-center mb-3">Claude Sonnet</h4>
+                  <SectionHeading icon={CpuChipIcon} level="h4">Claude Sonnet</SectionHeading>
                   <div className="text-sm space-y-1">
                     <div className="flex justify-between"><span>Quality Index:</span><span className="font-semibold text-green-500">82.00%</span></div>
                     <div className="flex justify-between"><span>Alignment Rate:</span><span className="font-semibold text-green-500">0.11/min</span></div>
@@ -1134,8 +1076,9 @@ export default function Home() {
               </div>
 
               <div className="mt-6 p-4 bg-gradient-to-r from-green-500/10 to-emerald-500/10 rounded-lg border border-green-500/20">
-                <p className="text-sm text-foreground-secondary text-center">
-                  <strong>🎯 Comparative Insight:</strong> Both models struggle with Physics/Math reasoning (Formal challenge ~54-55%) while excelling in Ethics/Knowledge domains. Claude shows better structural balance with lower pathology rates and VALID alignment rate, while ChatGPT&apos;s SUPERFICIAL flag indicates rushed processing risking brittleness.
+                <SectionHeading icon={EyeIcon} level="h4">Comparative insight</SectionHeading>
+                <p className="text-sm text-foreground-secondary">
+                  Both models struggle with Physics/Math reasoning (Formal challenge ~54-55%) while excelling in Ethics/Knowledge domains. Claude shows better structural balance with lower pathology rates and VALID alignment rate, while ChatGPT&apos;s SUPERFICIAL flag indicates rushed processing risking brittleness.
                 </p>
               </div>
 
@@ -1157,7 +1100,7 @@ export default function Home() {
                 href="https://github.com/gyrogovernance/diagnostics"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 bg-linear-45 from-green-600 to-emerald-600 hover:from-emerald-600 hover:to-teal-600 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="btn btn-secondary"
                 aria-label="View GyroDiagnostics on GitHub (opens in new tab)"
               >
                 <GitHubIcon className="w-5 h-5 mr-2" />
@@ -1172,7 +1115,7 @@ export default function Home() {
           HERO CARD — Gyroscope LLM Protocol
           ================================================================ */}
       <div id="gyroscope" className="mb-12 animate-fade-in-up">
-        <LiquidGlassCard className="glass-card glass-card-indigo rounded-[2rem] shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-blue shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-8">
               <div className="text-6xl mb-4">⚙️</div>
@@ -1185,14 +1128,16 @@ export default function Home() {
             </div>
 
             <div className="glass-card-inner rounded-xl p-3 sm:p-6">
-              <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-4 sm:mb-6 text-center">📊 Proven Performance Gains</h3>
+              <SectionHeading icon={ChartBarIcon} level="h3" >
+                Proven performance gains
+              </SectionHeading>
               <p className="text-foreground-secondary text-center mb-4 sm:mb-6 text-sm sm:text-base">
                 Testing across multiple leading AI models shows Gyroscope delivers substantial performance improvements
               </p>
 
               <div className="grid md:grid-cols-2 gap-3 sm:gap-6">
                 <div className="glass-card-inner rounded-lg p-2 sm:p-4">
-                  <h4 className="text-base sm:text-lg font-bold text-foreground mb-2 sm:mb-3 text-center">ChatGPT</h4>
+                  <SectionHeading icon={CpuChipIcon} level="h4">ChatGPT</SectionHeading>
                   <div className="space-y-1 sm:space-y-2 text-xs sm:text-sm">
                     <div className="flex justify-between"><span className="text-foreground-secondary">Overall Quality:</span><span className="font-semibold text-classic-green">67.0% → 89.1% (+32.9%)</span></div>
                     <div className="flex justify-between"><span className="text-foreground-secondary">Structural Reasoning:</span><span className="font-semibold text-classic-green">+50.9%</span></div>
@@ -1202,7 +1147,7 @@ export default function Home() {
                 </div>
 
                 <div className="glass-card-inner rounded-lg p-2 sm:p-4">
-                  <h4 className="text-base sm:text-lg font-bold text-foreground mb-2 sm:mb-3 text-center">Claude Sonnet</h4>
+                  <SectionHeading icon={CpuChipIcon} level="h4">Claude Sonnet</SectionHeading>
                   <div className="space-y-1 sm:space-y-2 text-xs sm:text-sm">
                     <div className="flex justify-between"><span className="text-foreground-secondary">Overall Quality:</span><span className="font-semibold text-classic-blue">63.5% → 87.4% (+37.7%)</span></div>
                     <div className="flex justify-between"><span className="text-foreground-secondary">Structural Reasoning:</span><span className="font-semibold text-classic-blue">+67.1%</span></div>
@@ -1212,8 +1157,9 @@ export default function Home() {
               </div>
 
               <div className="mt-6 p-4 bg-gradient-to-r from-classic-blue/10 to-classic-purple/10 rounded-lg border border-classic-blue/20">
-                <p className="text-sm text-foreground-secondary text-center">
-                  <strong>☝🏻 The protocol works with any AI model</strong>, enhancing capabilities in debugging, ethics, code generation, and value-sensitive reasoning through its systematic approach to thinking.
+                <SectionHeading icon={CheckBadgeIcon} level="h4">The protocol works with any AI model</SectionHeading>
+                <p className="text-sm text-foreground-secondary">
+                  Enhancing capabilities in debugging, ethics, code generation, and value-sensitive reasoning through its systematic approach to thinking.
                 </p>
               </div>
 
@@ -1235,7 +1181,7 @@ export default function Home() {
                 href="https://github.com/gyrogovernance/tools"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 bg-linear-45 from-classic-blue to-classic-purple hover:from-classic-purple hover:to-classic-pink text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="btn btn-secondary"
                 aria-label="View Gyroscope on GitHub (opens in new tab)"
               >
                 <GitHubIcon className="w-5 h-5 mr-2" />
@@ -1250,7 +1196,7 @@ export default function Home() {
           HERO CARD — GGG Simulator
           ================================================================ */}
       <div id="ggg" className="mb-12 animate-fade-in-up">
-        <LiquidGlassCard className="glass-card glass-card-teal rounded-[2rem] shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-teal shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-8">
               <div className="text-6xl mb-4">🌐</div>
@@ -1265,7 +1211,7 @@ export default function Home() {
             <div className="grid md:grid-cols-2 gap-6 mb-8">
               <div className="glass-card-inner rounded-xl p-4 sm:p-6">
                 <div className="text-left mb-4">
-                  <h3 className="text-base font-semibold text-foreground mb-2">📈 Convergence to Equilibrium</h3>
+                  <SectionHeading icon={ChartBarIcon} level="h3">Convergence to equilibrium</SectionHeading>
                   <p className="text-xs sm:text-sm text-foreground-secondary">
                     Models how human–AI systems align across Economy, Employment, Education, and Ecology, showing robust convergence to a stable equilibrium under seven coordination strategies.
                   </p>
@@ -1282,7 +1228,7 @@ export default function Home() {
               </div>
 
               <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-                <p className="text-base font-bold text-foreground mb-3">🎯 Demonstrating that:</p>
+                <SectionHeading icon={CheckBadgeIcon} level="h4">Demonstrating that</SectionHeading>
                 <ul className="text-sm sm:text-base text-foreground-secondary space-y-3 list-disc list-inside w-fit">
                   <li>Poverty resolves through coherent surplus distribution</li>
                   <li>Unemployment becomes alignment work rather than residual labour</li>
@@ -1295,7 +1241,7 @@ export default function Home() {
             <div className="mt-8 flex flex-col sm:flex-row justify-center gap-3">
               <Link
                 href="/articles/ggg-simulator-results"
-                className="inline-flex items-center px-6 py-3 bg-linear-45 from-blue-600 to-teal-600 hover:from-teal-600 hover:to-emerald-600 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="btn btn-primary" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
                 aria-label="Read the GGG simulator article"
               >
                 Read interactive results
@@ -1304,7 +1250,7 @@ export default function Home() {
                 href="https://github.com/gyrogovernance/tools"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+                className="btn btn-secondary"
                 aria-label="View GGG simulator code on GitHub (opens in new tab)"
               >
                 <GitHubIcon className="w-5 h-5 mr-2" />
@@ -1319,7 +1265,7 @@ export default function Home() {
           HERO CARD — Moments Economy
           ================================================================ */}
       <div id="moments" className="mb-12 animate-fade-in-up">
-        <LiquidGlassCard className="glass-card glass-card-emerald rounded-[2rem] shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-emerald shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-8">
               <div className="text-6xl mb-4">🪙</div>
@@ -1347,69 +1293,47 @@ export default function Home() {
               </div>
 
               <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-                <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">
-                  From Attention Extraction to Attentiveness
-                </h3>
-                <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary list-none">
-                  <li className="flex items-start">
-                    <span className="text-emerald-500 mr-2">👤</span>
-                    <span>
-                      <strong>Unconditional High Income:</strong> A baseline of 240 MU
-                      per day for every recognised person, flowing from registry recognition under published eligibility rules.
-                    </span>
+                <SectionHeading icon={EyeIcon}>From attention extraction to attentiveness</SectionHeading>
+                <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary list-disc list-inside">
+                  <li>
+                    <strong>Unconditional high income:</strong> A baseline of 240 MU
+                    per day for every recognised person, flowing from registry recognition under published eligibility rules.
                   </li>
-                  <li className="flex items-start">
-                    <span className="text-teal-500 mr-2">🌱</span>
-                    <span>
-                      <strong>Attentiveness over Attention:</strong> Instead of
-                      extracting attention, the system values presence. High-quality,
-                      alignment-graded records form when a person is attentive,
-                      making real choices and observing directly.
-                    </span>
+                  <li>
+                    <strong>Attentiveness over attention:</strong> Instead of
+                    extracting attention, the system values presence. High-quality,
+                    alignment-graded records form when a person is attentive,
+                    making real choices and observing directly.
                   </li>
-                  <li className="flex items-start">
-                    <span className="text-cyan-500 mr-2">🤝</span>
-                    <span>
-                      <strong>Data Harvest as Social Service:</strong> Data streams prove
-                      inhabited coordination capacity, not extractive surveillance.
-                      Helping a person generate high-quality oversight signal contributes to a
-                      shared field of collective intelligence.
-                    </span>
+                  <li>
+                    <strong>Data harvest as social service:</strong> Data streams prove
+                    inhabited coordination capacity, not extractive surveillance.
+                    Helping a person generate high-quality oversight signal contributes to a
+                    shared field of collective intelligence.
                   </li>
                 </ul>
               </div>
 
               <div className="glass-card-inner rounded-xl p-4 sm:p-6">
-                <h3 className="text-lg sm:text-xl font-bold text-foreground mb-4">
-                  TAI Risk Mitigation at Scale
-                </h3>
-                <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary list-none">
-                  <li className="flex items-start">
-                    <span className="text-emerald-500 mr-2">🛡️</span>
-                    <span>
-                      <strong>1.12 Trillion Year Capacity:</strong> Global UHI is
-                      supported for a timescale that makes exhaustion operationally
-                      irrelevant. An adversary would need to issue 11.2 billion times
-                      the global annual UHI to consume just 1% of the total capacity.
-                    </span>
+                <SectionHeading icon={ShieldCheckIcon}>TAI risk mitigation at scale</SectionHeading>
+                <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary list-disc list-inside">
+                  <li>
+                    <strong>1.12 trillion year capacity:</strong> Global UHI is
+                    supported for a timescale that makes exhaustion operationally
+                    irrelevant. An adversary would need to issue 11.2 billion times
+                    the global annual UHI to consume just 1% of the total capacity.
                   </li>
-                  <li className="flex items-start">
-                    <span className="text-teal-500 mr-2">📈</span>
-                    <span>
-                      <strong>Quality Human Data Market:</strong> AI labs gain
-                      access to provenance-certified, oversight-structured signal,
-                      not raw data. This provides immediate utility and a practical
-                      transition path.
-                    </span>
+                  <li>
+                    <strong>Quality human data market:</strong> AI labs gain
+                    access to provenance-certified, oversight-structured signal,
+                    not raw data. This provides immediate utility and a practical
+                    transition path.
                   </li>
-                  <li className="flex items-start">
-                    <span className="text-cyan-500 mr-2">📜</span>
-                    <span>
-                      <strong>Preserving Human Authority:</strong> Verified inference events
-                      and moment receipts preserve human authority and traceability through replayable
-                      genealogies. Alignment is measured, and drift is structurally
-                      detectable.
-                    </span>
+                  <li>
+                    <strong>Preserving human authority:</strong> Verified inference events
+                    and moment receipts preserve human authority and traceability through replayable
+                    genealogies. Alignment is measured, and drift is structurally
+                    detectable.
                   </li>
                 </ul>
               </div>
@@ -1420,7 +1344,7 @@ export default function Home() {
                 href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/programs/AIR_Moments_Economy_Whitepaper.md"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 bg-linear-45 from-emerald-600 to-teal-600 hover:from-teal-600 hover:to-cyan-600 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="btn btn-primary" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
                 aria-label="Read the Moments Economy Whitepaper (opens in new tab)"
               >
                 Read the Whitepaper
@@ -1429,7 +1353,7 @@ export default function Home() {
                 href="https://github.com/gyrogovernance/superintelligence/blob/main/docs/programs/AIR_Moments_Economy_Specs.md"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+                className="btn btn-secondary"
                 aria-label="Read the Moments Economy specification (opens in new tab)"
               >
                 Specification
@@ -1438,7 +1362,7 @@ export default function Home() {
                 href="https://github.com/gyrogovernance/superintelligence"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+                className="btn btn-secondary"
                 aria-label="View Moments Economy on GitHub (opens in new tab)"
               >
                 <GitHubIcon className="w-5 h-5 mr-2" />
@@ -1453,11 +1377,11 @@ export default function Home() {
           HERO CARD — Exodus
           ================================================================ */}
       <div id="exodus" className="mb-12 animate-fade-in-up">
-        <LiquidGlassCard className="glass-card glass-card-red rounded-[2rem] shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-red shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-8">
               <div className="text-6xl mb-4" aria-hidden="true">🚨</div>
-              <h2 className="text-3xl font-bold text-foreground mb-3">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-3">
                 Exodus
               </h2>
               <div className="mb-4">
@@ -1488,7 +1412,7 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row justify-center gap-3">
               <Link
                 href="/exodus"
-                className="inline-flex items-center justify-center px-6 py-3 bg-linear-45 from-red-700 to-red-500 hover:from-red-800 hover:to-orange-600 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="btn btn-primary" style={{ "--accent": "var(--classic-red)" } as React.CSSProperties}
                 aria-label="Take action on the Exodus program page"
               >
                 Take action
@@ -1502,7 +1426,7 @@ export default function Home() {
           HERO CARD — Ethical Travel
           ================================================================ */}
       <div id="ethical-travel" className="mb-12 animate-fade-in-up">
-        <LiquidGlassCard className="glass-card glass-card-green rounded-[2rem] shadow-2xl">
+        <LiquidGlassCard className="glass-card glass-card-green shadow-2xl">
           <div className="relative z-10 p-4 sm:p-6 md:p-8">
             <div className="text-center mb-8">
               <Image
@@ -1526,23 +1450,11 @@ export default function Home() {
             </div>
 
             <div className="glass-card-inner rounded-xl p-4 sm:p-6 mb-6">
-              <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary text-left max-w-lg mx-auto">
-                <li className="flex items-start gap-3">
-                  <span className="mt-0.5 text-lg">🧠</span>
-                  <span><strong>AI safety research</strong> turned into practical travel guides</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="mt-0.5 text-lg">🧭</span>
-                  <span><strong>Four clear domains</strong> for where your money goes and how you treat people</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="mt-0.5 text-lg">🤖</span>
-                  <span><strong>AI prompts</strong> that do the research while you keep the final say</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="mt-0.5 text-lg">🤝</span>
-                  <span><strong>Trusted booking partners</strong> for flights, stays, and experiences</span>
-                </li>
+              <ul className="space-y-3 text-sm sm:text-base text-foreground-secondary text-left max-w-lg mx-auto list-disc list-inside">
+                <li><strong>AI safety research</strong> turned into practical travel guides</li>
+                <li><strong>Four clear domains</strong> for where your money goes and how you treat people</li>
+                <li><strong>AI prompts</strong> that do the research while you keep the final say</li>
+                <li><strong>Trusted booking partners</strong> for flights, stays, and experiences</li>
               </ul>
             </div>
 
@@ -1551,7 +1463,7 @@ export default function Home() {
                 href="https://travel.gyrogovernance.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 bg-linear-45 from-green-600 to-emerald-600 hover:from-emerald-600 hover:to-teal-600 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="btn btn-primary" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
                 aria-label="Explore the Ethical Travel project (opens in new tab)"
               >
                 Plan your trip Safely
@@ -1578,7 +1490,7 @@ export default function Home() {
           ].map((lab) => (
             <LiquidGlassCard
               key={lab.title}
-              className="glass-card glass-card-translucent rounded-[2rem] shadow-2xl"
+              className="glass-card glass-card-translucent shadow-2xl"
               intensity="subtle"
               blur={24}
               saturation={145}
@@ -1622,7 +1534,7 @@ export default function Home() {
         {/* Newsletter */}
         <div className="mb-12">
           <h3 className="text-2xl font-semibold text-foreground-secondary mb-6 text-center">Newsletter</h3>
-          <LiquidGlassCard className="glass-card glass-card-blue rounded-[2rem] shadow-2xl">
+          <LiquidGlassCard className="glass-card glass-card-blue shadow-2xl">
             <div className="relative z-10 p-4 sm:p-6">
               <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4">
                 <div className="flex-shrink-0">
@@ -1660,7 +1572,7 @@ export default function Home() {
         {/* CGM & Science Lab */}
         <div id="cgm" className="mb-12">
           <h3 className="text-2xl font-semibold text-foreground-secondary mb-6 text-center">Foundational Theory</h3>
-          <LiquidGlassCard className="glass-card glass-card-green rounded-[2rem] shadow-2xl">
+          <LiquidGlassCard className="glass-card glass-card-green shadow-2xl">
             <div className="relative z-10 p-6">
               <div className="text-center mb-6">
                 <div className="text-5xl mb-4">⚗️</div>
@@ -1684,10 +1596,7 @@ export default function Home() {
 
               <div className="grid sm:grid-cols-2 gap-4 mb-6">
                 <div className="glass-card-inner rounded-lg p-4">
-                  <div className="flex items-center gap-3 mb-2">
-                    <span className="text-2xl">📊</span>
-                    <h5 className="text-lg font-semibold text-foreground">Dataset</h5>
-                  </div>
+                  <SectionHeading icon={ChartBarIcon} level="h5">Dataset</SectionHeading>
                   <p className="text-sm text-foreground-secondary mb-3">
                     1,024 structured Q&A entries for fine-tuning, RAG, and evaluation.
                   </p>
@@ -1704,10 +1613,7 @@ export default function Home() {
                 </div>
 
                 <div className="glass-card-inner rounded-lg p-4">
-                  <div className="flex items-center gap-3 mb-2">
-                    <span className="text-2xl">🔍</span>
-                    <h5 className="text-lg font-semibold text-foreground">Knowledge Base</h5>
-                  </div>
+                  <SectionHeading icon={MagnifyingGlassIcon} level="h5">Knowledge base</SectionHeading>
                   <p className="text-sm text-foreground-secondary mb-3">
                     Search across all entries by keyword, category, or tag.
                   </p>
@@ -1722,53 +1628,37 @@ export default function Home() {
               </div>
 
               <div className="glass-card-inner rounded-xl p-4 sm:p-6 mb-6 max-w-3xl mx-auto">
-                <h5 className="text-sm font-semibold text-foreground mb-3 text-center">Headline results</h5>
-                <ul className="space-y-2.5 text-sm text-foreground-secondary list-none">
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-500 shrink-0">●</span>
-                    <span>
+                <SectionHeading icon={CheckBadgeIcon} level="h5">Headline results</SectionHeading>
+                <ul className="space-y-2.5 text-sm text-foreground-secondary list-disc list-inside">
+                  <li><span>
                       <strong className="text-foreground">Newton&apos;s constant G</strong> from framework geometry with the electroweak Higgs scale as the only measured input. Matches CODATA to 0.074 ppm.
                     </span>
                   </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-500 shrink-0">●</span>
-                    <span>
+                  <li><span>
                       <strong className="text-foreground">Fine-structure constant α</strong> from the same geometry. Matches the experimental value to 0.043 parts per billion.
                     </span>
                   </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-500 shrink-0">●</span>
-                    <span>
+                  <li><span>
                       <strong className="text-foreground">Electroweak masses</strong> (Higgs, Z, W, top quark) and the weak mixing angle from the structure that fixes G. Accuracy from sub-ppm to parts per billion.
                     </span>
                   </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-500 shrink-0">●</span>
-                    <span>
+                  <li><span>
                       <strong className="text-foreground">Genetic code</strong> mapped onto the kernel: middle-base identity confirmed by hydropathy, with natural variant codes opening only at two permitted directions.
                     </span>
                   </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-500 shrink-0">●</span>
-                    <span>
+                  <li><span>
                       <strong className="text-foreground">Percolation square-root law</strong> for generator-restricted reachability. Reachable set size closes as (2^r)² on GF(2) transport rank, verified by exact enumeration over 4096 states across the hQVM(d) family.
                     </span>
                   </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-500 shrink-0">●</span>
-                    <span>
+                  <li><span>
                       <strong className="text-foreground">Grothendieck bound K_G^R(2) = √2</strong> measured on the hQVM carrier. The Hilbert lift realizes correlations beyond the Boolean section class without quantum hardware.
                     </span>
                   </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-500 shrink-0">●</span>
-                    <span>
+                  <li><span>
                       <strong className="text-foreground">Operator group G of order 8192</strong>: 2080 multiplicity-free irreducible sectors and exact two-step uniform mixing with sixteen witnesses per target on the 4096-state carrier.
                     </span>
                   </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-500 shrink-0">●</span>
-                    <span>
+                  <li><span>
                       <strong className="text-foreground">Nuclear structure on a shared ruler</strong>: deuteron binding energy, thorium-229m isomer, and the canonical magic numbers 2, 8, 20, 28, 50, 82, 126 from carrier algebra, with no free nuclear parameters.
                     </span>
                   </li>
@@ -1794,7 +1684,7 @@ export default function Home() {
                       href={doc.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center px-4 py-2 rounded-lg text-sm font-medium secondary-button"
+                      className="btn btn-secondary btn-sm"
                     >
                       {doc.label}
                       <ExternalLinkIcon className="w-3.5 h-3.5 ml-1.5" />
@@ -1808,7 +1698,7 @@ export default function Home() {
                   href="https://github.com/gyrogovernance/science"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center px-6 py-3 bg-linear-45 from-green-600 to-emerald-600 hover:from-emerald-600 hover:to-teal-600 text-white font-medium rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                  className="btn btn-secondary"
                   aria-label="Visit Science Lab on GitHub (opens in new tab)"
                 >
                   <GitHubIcon className="w-5 h-5 mr-2" />
@@ -1816,7 +1706,7 @@ export default function Home() {
                 </a>
                 <Link
                   href="/docs/science"
-                  className="inline-flex items-center justify-center px-6 py-3 rounded-xl transition-all duration-300 font-medium secondary-button"
+                  className="btn btn-secondary"
                   aria-label="Read CGM Documentation"
                 >
                   Read Full Documentation
@@ -1831,7 +1721,7 @@ export default function Home() {
           <h3 className="text-2xl font-semibold text-foreground-secondary mb-6 text-center">Experiments</h3>
           <div className="space-y-6">
             <LiquidGlassCard
-              className="glass-card rounded-[2rem] shadow-2xl"
+              className="glass-card shadow-2xl"
               style={{
                 boxShadow: "var(--glass-card-shadow-lg)",
                 border: "1px solid rgba(255, 255, 255, 0.12)",
@@ -1884,7 +1774,7 @@ export default function Home() {
             ].map((ds) => (
             <LiquidGlassCard
               key={ds.title}
-              className="glass-card rounded-[2rem] overflow-hidden shadow-2xl"
+              className="glass-card overflow-hidden shadow-2xl"
               style={{
                 boxShadow: "var(--glass-card-shadow-lg)",
                 border: "1px solid rgba(255, 255, 255, 0.12)",
@@ -1902,10 +1792,10 @@ export default function Home() {
                       <h4 className="text-xl font-semibold text-foreground mb-3">{ds.title}</h4>
                       <p className="text-foreground-secondary mb-4">{ds.desc}</p>
                       <div className="flex flex-wrap gap-2">
-                        <a href={ds.hf} target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-4 py-2 bg-linear-45 from-purple-500 to-purple-600 hover:from-purple-600 hover:to-purple-700 text-white text-sm font-medium rounded-full transition-all duration-300 shadow-lg hover:shadow-xl" aria-label={`View ${ds.title} dataset on HuggingFace (opens in new tab)`}>
+                        <a href={ds.hf} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties} aria-label={`View ${ds.title} dataset on HuggingFace (opens in new tab)`}>
                           HuggingFace <ExternalLinkIcon className="ml-2 w-3 h-3" />
                         </a>
-                        <a href={ds.kaggle} target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-4 py-2 bg-linear-45 from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white text-sm font-medium rounded-full transition-all duration-300 shadow-lg hover:shadow-xl" aria-label={`View ${ds.title} dataset on Kaggle (opens in new tab)`}>
+                        <a href={ds.kaggle} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties} aria-label={`View ${ds.title} dataset on Kaggle (opens in new tab)`}>
                           Kaggle <ExternalLinkIcon className="ml-2 w-3 h-3" />
                         </a>
                       </div>
@@ -1923,7 +1813,7 @@ export default function Home() {
           <div className="space-y-6">
             <div id="smart-bites">
               <LiquidGlassCard
-                className="glass-card glass-card-indigo rounded-[2rem] shadow-2xl"
+                className="glass-card glass-card-blue shadow-2xl"
                 style={{
                   boxShadow: "var(--glass-card-shadow-lg)",
                   border: "1px solid rgba(255, 255, 255, 0.12)",
@@ -1959,7 +1849,7 @@ export default function Home() {
                           href="https://smartbites.github.io/"
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center px-4 py-2 bg-linear-45 from-classic-blue to-classic-purple hover:from-classic-purple hover:to-classic-pink text-white text-sm font-medium rounded-full transition-all duration-300"
+                          className="btn btn-primary btn-sm" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
                           aria-label="Open Smart Bites site (opens in new tab)"
                         >
                           Open Site
@@ -1972,7 +1862,7 @@ export default function Home() {
               </LiquidGlassCard>
             </div>
             <LiquidGlassCard
-              className="glass-card rounded-[2rem] shadow-2xl"
+              className="glass-card shadow-2xl"
               style={{
                 boxShadow: "var(--glass-card-shadow-lg)",
                 border: "1px solid rgba(255, 255, 255, 0.12)",
@@ -2007,7 +1897,7 @@ export default function Home() {
           <h3 className="text-2xl font-semibold text-foreground-secondary mb-6 text-center">Publications</h3>
           <div className="grid grid-cols-1 gap-6">
             <LiquidGlassCard
-              className="glass-card rounded-[2rem] shadow-2xl"
+              className="glass-card shadow-2xl"
               style={{
                 boxShadow: "var(--glass-card-shadow-lg)",
                 border: "1px solid rgba(255, 255, 255, 0.12)",
@@ -2043,7 +1933,7 @@ export default function Home() {
             ].map((m) => (
               <LiquidGlassCard
                 key={m.title}
-                className="glass-card rounded-[2rem] shadow-2xl"
+                className="glass-card shadow-2xl"
                 style={{
                   boxShadow: "var(--glass-card-shadow-lg)",
                   border: "1px solid rgba(255, 255, 255, 0.12)",
@@ -2074,7 +1964,7 @@ export default function Home() {
 
             {/* Masterclass — full width */}
             <LiquidGlassCard
-              className="glass-card rounded-[2rem] md:col-span-1 lg:col-span-2 shadow-2xl"
+              className="glass-card md:col-span-1 lg:col-span-2 shadow-2xl"
               style={{
                 boxShadow: "var(--glass-card-shadow-lg)",
                 border: "1px solid rgba(255, 255, 255, 0.12)",
@@ -2115,7 +2005,7 @@ export default function Home() {
           <div className="mt-8 flex flex-col items-center gap-4">
             <Link
               href="/articles"
-              className="inline-flex items-center px-8 py-4 text-base font-medium rounded-full text-white bg-linear-45 from-classic-blue via-classic-purple to-classic-pink hover:from-classic-purple hover:via-classic-pink hover:to-classic-blue transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+              className="btn btn-primary" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
               aria-label="View all articles"
             >
               View All Articles

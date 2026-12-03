@@ -70,96 +70,93 @@ export default function MobileMenu() {
         }`}
       >
         <LiquidGlassCard
-          className="glass-card glass-card-translucent rounded-[2rem] p-1 w-full"
+          className="glass-card glass-card-translucent p-1 w-full"
           intensity="subtle"
           blur={22}
           saturation={145}
           luminosity={108}
           shadowIntensity={0.14}
         >
-          <nav className="flex flex-col py-4" role="navigation" aria-label="Mobile navigation">
+          <nav className="flex flex-col py-2" role="navigation" aria-label="Mobile navigation">
             <Link
               href="/"
-              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-6 py-3 text-base font-bold transition-all duration-200 focus:outline-none focus:bg-classic-blue/10 active:scale-[0.98]"
+              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-4 py-3 text-base font-medium transition-all duration-200 focus:outline-none focus:bg-classic-blue/10"
               aria-label="Home page"
               onClick={closeMenu}
             >
-              <div className="flex items-center">
+              <span className="flex items-center">
                 <span className="mr-3 text-xl">🏠</span>
                 <span>Home</span>
-              </div>
-            </Link>
+              </span></Link>
             <Link
               href="/about"
-              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-6 py-3 text-base font-bold transition-all duration-200 focus:outline-none focus:bg-classic-blue/10 active:scale-[0.98]"
+              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-4 py-3 text-base font-medium transition-all duration-200 focus:outline-none focus:bg-classic-blue/10"
               aria-label="About Gyro Governance"
               onClick={closeMenu}
             >
-              <div className="flex items-center">
+              <span className="flex items-center">
                 <span className="mr-3 text-xl">ℹ️</span>
                 <span>About</span>
-              </div>
-            </Link>
-            <div className="px-6 pt-3 pb-1 text-xs font-bold uppercase tracking-wider text-foreground-tertiary">
+              </span></Link>
+
+            <p className="px-4 pt-4 pb-1 text-xs font-semibold text-foreground-tertiary">
               Programs
-            </div>
+            </p>
             <Link
               href="/air-office"
-              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-6 py-3 text-base font-bold transition-all duration-200 focus:outline-none focus:bg-classic-blue/10 active:scale-[0.98]"
+              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-4 py-3 text-base font-medium transition-all duration-200 focus:outline-none focus:bg-classic-blue/10"
               aria-label="AIR Office program"
               onClick={closeMenu}
             >
-              <div className="flex items-center">
+              <span className="flex items-center">
                 <span className="mr-3 text-xl">🖥️</span>
                 <span>AIR Office</span>
-              </div>
-            </Link>
+              </span></Link>
             <Link
               href="/exodus"
-              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-6 py-3 text-base font-bold transition-all duration-200 focus:outline-none focus:bg-classic-blue/10 active:scale-[0.98]"
+              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-4 py-3 text-base font-medium transition-all duration-200 focus:outline-none focus:bg-classic-blue/10"
               aria-label="Exodus program"
               onClick={closeMenu}
             >
-              <div className="flex items-center">
+              <span className="flex items-center">
                 <span className="mr-3 text-xl">🌍</span>
                 <span>Exodus</span>
-              </div>
-            </Link>
+              </span></Link>
+
+            <div className="mx-4 my-2 border-t border-border/50"></div>
+
             <Link
               href="/articles"
-              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-6 py-3 text-base font-bold transition-all duration-200 focus:outline-none focus:bg-classic-blue/10 active:scale-[0.98]"
+              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-4 py-3 text-base font-medium transition-all duration-200 focus:outline-none focus:bg-classic-blue/10"
               aria-label="Articles"
               onClick={closeMenu}
             >
-              <div className="flex items-center">
+              <span className="flex items-center">
                 <span className="mr-3 text-xl">📚</span>
                 <span>Articles</span>
-              </div>
-            </Link>
+              </span></Link>
             <Link
               href="/docs"
-              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-6 py-3 text-base font-bold transition-all duration-200 focus:outline-none focus:bg-classic-blue/10 active:scale-[0.98]"
+              className="mobile-nav-link text-foreground hover:text-classic-blue hover:bg-classic-blue/10 px-4 py-3 text-base font-medium transition-all duration-200 focus:outline-none focus:bg-classic-blue/10"
               aria-label="Documentation"
               onClick={closeMenu}
             >
-              <div className="flex items-center">
+              <span className="flex items-center">
                 <span className="mr-3 text-xl">📖</span>
                 <span>Docs</span>
-              </div>
-            </Link>
+              </span></Link>
 
-            {/* Divider */}
-            <div className="my-2 mx-6 border-t border-border/50"></div>
+            <div className="mx-4 my-2 border-t border-border/50"></div>
             
             <a
               href="https://github.com/gyrogovernance"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center mx-6 my-2 px-6 py-3 text-base font-bold bg-linear-45 from-classic-blue via-classic-purple to-classic-pink hover:from-classic-purple hover:via-classic-pink hover:to-classic-blue text-white rounded-full transition-all duration-300 shadow-lg hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-classic-blue/50 active:scale-[0.98]"
+              className="btn btn-secondary mx-4 my-2"
               aria-label="Visit Gyro Governance GitHub organization (opens in new tab)"
               onClick={closeMenu}
             >
-              <GitHubIcon className="w-5 h-5 mr-2" />
+              <GitHubIcon className="w-4 h-4 mr-2" />
               GitHub
             </a>
           </nav>
@@ -172,8 +169,9 @@ export default function MobileMenu() {
     <>
       {/* Mobile Menu Button */}
       <button
-        className="md:hidden text-foreground-secondary hover:text-classic-blue transition-colors duration-200 relative z-[1020]"
+        className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-foreground-secondary hover:text-classic-blue hover:bg-classic-blue/10 transition-colors duration-200 relative z-[1020] focus:outline-none focus-visible:ring-2 focus-visible:ring-focus focus-visible:ring-offset-2"
         aria-label="Toggle mobile menu"
+        aria-expanded={isOpen}
         onClick={toggleMenu}
       >
         {isOpen ? (

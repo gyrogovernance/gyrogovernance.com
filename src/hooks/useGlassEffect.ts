@@ -51,7 +51,7 @@ export const useGlassEffect = ({
   blur,
   saturation,
   luminosity = 100,
-  cornerRadius = 12,
+  cornerRadius,
   borderWidth = 0.5,
   borderOpacity,
   shadowIntensity,
@@ -169,7 +169,10 @@ export const useGlassEffect = ({
       backdropFilter: filters,
       WebkitBackdropFilter: filters,
       border: `${borderWidth}px solid rgba(255, 255, 255, ${borderOpacityValue + fresnelReflectance * 0.3})`,
-      borderRadius: `${cornerRadius}px`,
+      // Radius is omitted when not explicitly requested, so that the
+      // surface's own class owns its geometry rather than an inline default
+      // overriding it.
+      ...(cornerRadius === undefined ? {} : { borderRadius: `${cornerRadius}px` }),
       boxShadow: shadows.join(', '),
       transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.2s ease-out',
       transform: 'translateZ(0)',

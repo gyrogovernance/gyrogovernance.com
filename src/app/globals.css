@@ -78,6 +78,18 @@
   --text-3xl: 1.875rem;
   --text-4xl: 2.25rem;
 
+  /* Radius Scale — the only radii a surface may use */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Inset of an inner surface inside its outer card, used to derive the
+     concentric inner radius: r-inner = r-outer - inset */
+  --surface-inset: 12px;
+
   /* Classic OS Palette */
   --classic-blue: #007aff;
   --classic-green: #34c759;
@@ -102,6 +114,42 @@
   --bg-elevated: #ffffff;
   --bg-overlay: rgba(255, 255, 255, 0.9);
 
+  /* Surface Roles — stage, raised, nested. Structure is neutral; accent
+     colors never express structure. */
+  --surface-stage: #ffffff;
+  --surface-raised: rgba(255, 255, 255, 0.86);
+  /* Nested is a solid surface, not an overlay. A translucent white reads as a
+     flat slab in light mode and as a white wash in dark; a solid step of the
+     neutral ramp reads as "above its parent" in both. The alpha keeps the card
+     material visible through the step without changing its hue. */
+  --surface-nested: rgb(250 250 251 / 0.42);
+  --surface-hover: rgba(0, 0, 0, 0.05);
+  --surface-selected: rgba(0, 122, 255, 0.1);
+
+  /* Line Roles */
+  --line-soft: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.16);
+
+  /* Focus */
+  --focus-ring: #0056b3;
+
+  /* Status */
+  --status-danger: #c4271a;
+  --status-warning: #8a5a00;
+  --status-success: #1c6b3c;
+
+  /* Button material — tinted glass, not flat fill. The primary borrows the
+     accent so a program's colour carries through to its action. */
+  --btn-primary-bg: color-mix(in srgb, var(--accent, var(--classic-blue)) 16%, rgba(255, 255, 255, 0.72));
+  --btn-primary-bg-hover: color-mix(in srgb, var(--accent, var(--classic-blue)) 26%, rgba(255, 255, 255, 0.82));
+  --btn-primary-bg-press: color-mix(in srgb, var(--accent, var(--classic-blue)) 34%, rgba(255, 255, 255, 0.9));
+  --btn-primary-text: color-mix(in srgb, var(--accent, var(--classic-blue)) 72%, #000000);
+  --btn-primary-edge: color-mix(in srgb, var(--accent, var(--classic-blue)) 45%, rgba(255, 255, 255, 0.6));
+  --btn-primary-edge-hover: color-mix(in srgb, var(--accent, var(--classic-blue)) 65%, rgba(255, 255, 255, 0.5));
+  --btn-primary-lift: 0 1px 2px rgb(0 0 0 / 0.06), 0 4px 12px rgb(0 0 0 / 0.08);
+
+  --btn-secondary-bg: rgba(255, 255, 255, 0.5);
+
   /* Glass System */
   --glass-nav-bg: rgba(255, 255, 255, 0.34);
   --glass-nav-border: rgba(255, 255, 255, 0.616);
@@ -111,6 +159,12 @@
   --glass-card-border: rgba(255, 255, 255, 0.85);
   --glass-card-shadow: 0 6px 22px rgba(0, 0, 0, 0.18), 0 2px 6px rgba(0, 0, 0, 0.12);
   --glass-card-shadow-lg: 0 14px 42px rgba(0, 0, 0, 0.2), 0 6px 16px rgba(0, 0, 0, 0.14);
+
+  /* Double rim: a dark outer hairline that defines the silhouette on light
+     backdrops, and an inner specular line that reads as the lit edge of the
+     material. Both are required; either alone collapses the card. */
+  --glass-rim-outer: rgba(0, 0, 0, 0.16);
+  --glass-rim-inner: rgba(255, 255, 255, 0.9);
 
   --glass-inner-bg: rgba(255, 255, 255, 0.4);
   --glass-inner-border: rgba(255, 255, 255, 0.95);
@@ -158,10 +212,45 @@
   --link-color: var(--classic-blue);
   --link-hover: var(--classic-purple);
 
-  --bg-base: #101141;
+  --bg-base: #0d1f33;
   --bg-surface: #141414;
   --bg-elevated: #1f1f1f;
   --bg-overlay: rgba(20, 20, 20, 0.9);
+
+  /* Surface Roles — Dark. Raised is lighter than the stage, by a smaller
+     increment than in light mode. */
+  --surface-stage: #0f2438;
+  --surface-raised: rgba(46, 46, 58, 0.92);
+  /* Dark: a solid step up from the stage, so the nested surface reads raised
+     rather than as a white film over the card. The alpha lets the card tint
+     through while the hue stays put. */
+  --surface-nested: rgb(52 52 84 / 0.78);
+  --surface-hover: rgba(255, 255, 255, 0.08);
+  --surface-selected: rgba(102, 179, 255, 0.16);
+
+  /* Line Roles — Dark. Lower alpha than light mode, to avoid luminous seams. */
+  --line-soft: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.18);
+
+  /* Focus */
+  --focus-ring: #99ccff;
+
+  /* Status — Dark. Lightened for contrast on dark fills. */
+  --status-danger: #ff8f80;
+  --status-warning: #f0c674;
+  --status-success: #7fd6a0;
+
+  /* Button material — Dark. A dark glass that lifts off the card, with a
+     light rim rather than a shadow. */
+  --btn-primary-bg: color-mix(in srgb, var(--accent, var(--classic-blue)) 30%, rgba(20, 20, 40, 0.62));
+  --btn-primary-bg-hover: color-mix(in srgb, var(--accent, var(--classic-blue)) 40%, rgba(20, 20, 40, 0.72));
+  --btn-primary-bg-press: color-mix(in srgb, var(--accent, var(--classic-blue)) 48%, rgba(20, 20, 40, 0.82));
+  --btn-primary-text: color-mix(in srgb, var(--accent, var(--classic-blue)) 55%, #ffffff);
+  --btn-primary-edge: color-mix(in srgb, var(--accent, var(--classic-blue)) 40%, rgba(255, 255, 255, 0.14));
+  --btn-primary-edge-hover: color-mix(in srgb, var(--accent, var(--classic-blue)) 60%, rgba(255, 255, 255, 0.2));
+  --btn-primary-lift: inset 0 1px 0 rgb(255 255 255 / 0.08);
+
+  --btn-secondary-bg: rgba(255, 255, 255, 0.06);
 
   /* Glass System — Dark */
   --glass-nav-bg: rgba(102, 106, 165, 0.425);
@@ -172,6 +261,11 @@
   --glass-card-border: rgba(255, 255, 255, 0.85);
   --glass-card-shadow: 0 6px 22px rgba(0, 0, 0, 0.38), 0 2px 6px rgba(0, 0, 0, 0.24);
   --glass-card-shadow-lg: 0 14px 42px rgba(0, 0, 0, 0.5), 0 6px 16px rgba(0, 0, 0, 0.35);
+
+  /* Dark rims: the outer line is a light alpha, not a dark one, or it reads as
+     a luminous neon seam. */
+  --glass-rim-outer: rgba(255, 255, 255, 0.14);
+  --glass-rim-inner: rgba(255, 255, 255, 0.06);
 
   --glass-inner-bg: rgba(255, 255, 255, 0.09);
   --glass-inner-border: rgba(36, 36, 36, 0.22);
@@ -222,6 +316,21 @@
   --color-border-hairline: var(--border-hairline);
   --color-border-inner: var(--border-inner);
   --color-border-outer: var(--border-outer);
+
+  --color-surface-stage: var(--surface-stage);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-nested: var(--surface-nested);
+  --color-surface-hover: var(--surface-hover);
+  --color-surface-selected: var(--surface-selected);
+  --color-line-soft: var(--line-soft);
+  --color-line-strong: var(--line-strong);
+  --color-focus: var(--focus-ring);
+
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
 
   --color-link: var(--link-color);
   --color-link-hover: var(--link-hover);
@@ -290,21 +399,21 @@ button, a, input, textarea, select,
   background-color: var(--bg-base);
   background-image:
     radial-gradient(ellipse 900px 650px at 12% 18%, rgba(59, 130, 246, 0.18), transparent 58%),
-    radial-gradient(ellipse 750px 550px at 88% 12%, rgba(99, 102, 241, 0.14), transparent 52%),
+    radial-gradient(ellipse 750px 550px at 88% 12%, rgba(52, 168, 110, 0.14), transparent 52%),
     radial-gradient(ellipse 680px 520px at 72% 78%, rgba(14, 165, 233, 0.12), transparent 50%),
-    radial-gradient(ellipse 600px 480px at 28% 85%, rgba(139, 92, 246, 0.10), transparent 48%),
+    radial-gradient(ellipse 600px 480px at 28% 85%, rgba(94, 178, 138, 0.10), transparent 48%),
     radial-gradient(ellipse 500px 400px at 50% 45%, rgba(147, 197, 253, 0.10), transparent 55%),
-    linear-gradient(155deg, #f0f6ff 0%, #dce8f8 38%, #e4eefb 62%, #edf4fc 100%);
+    linear-gradient(155deg, #f0f8ff 0%, #dcecf8 38%, #e4f2ee 62%, #edf6fc 100%);
 }
 
 .dark .blob-container {
   background-image:
     radial-gradient(ellipse 900px 650px at 12% 18%, rgba(59, 130, 246, 0.12), transparent 58%),
-    radial-gradient(ellipse 750px 550px at 88% 12%, rgba(99, 102, 241, 0.08), transparent 52%),
+    radial-gradient(ellipse 750px 550px at 88% 12%, rgba(52, 168, 110, 0.08), transparent 52%),
     radial-gradient(ellipse 680px 520px at 72% 78%, rgba(14, 165, 233, 0.06), transparent 50%),
-    radial-gradient(ellipse 600px 480px at 28% 85%, rgba(139, 92, 246, 0.06), transparent 48%),
+    radial-gradient(ellipse 600px 480px at 28% 85%, rgba(94, 178, 138, 0.06), transparent 48%),
     radial-gradient(ellipse 500px 400px at 50% 45%, rgba(147, 197, 253, 0.04), transparent 55%),
-    linear-gradient(155deg, #0c0c1d 0%, #101141 30%, #0d0d2b 60%, #0a0a1f 100%);
+    linear-gradient(155deg, #0a1420 0%, #0d1f33 30%, #0b1a24 60%, #081019 100%);
 }
 
 .page-body {
@@ -320,7 +429,7 @@ button, a, input, textarea, select,
 .blob-1 {
   width: 280px;
   height: 280px;
-  background-color: #ffa9d0;
+  background-color: #a7e8c0;
   top: -120px;
   right: -120px;
 }
@@ -328,7 +437,7 @@ button, a, input, textarea, select,
 .blob-2 {
   width: 320px;
   height: 320px;
-  background-color: #a596f9;
+  background-color: #9ec5f7;
   bottom: -160px;
   left: -160px;
 }
@@ -348,8 +457,8 @@ button, a, input, textarea, select,
   .blob-3 { width: 400px; height: 400px; }
 }
 
-.dark .blob-1 { background-color: #ff56e8a5; }
-.dark .blob-2 { background-color: #5940eaaa; }
+.dark .blob-1 { background-color: #6ee7b78a; }
+.dark .blob-2 { background-color: #4a8fe0aa; }
 .dark .blob-3 { background-color: #48c5ff7d; }
 
 /* Background Waves */
@@ -421,7 +530,7 @@ button, a, input, textarea, select,
 .glass-nav {
   overflow: visible;
   background: var(--glass-nav-bg);
-  border-radius: 2rem;
+  border-radius: var(--radius-xl);
   border: 1px solid var(--glass-nav-border);
   box-shadow: var(--glass-nav-shadow);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
@@ -429,9 +538,23 @@ button, a, input, textarea, select,
 }
 
 .glass-card {
-  border: 1px solid var(--glass-card-border);
+  border: 1px solid var(--glass-rim-outer);
   box-shadow: var(--glass-card-shadow-lg);
   background-color: var(--glass-card-bg);
+  border-radius: var(--radius-xl);
+}
+
+/* The inner specular line of the double rim. A pseudo-element rather than an
+   inset shadow so that hover can raise the drop shadow without stacking a
+   second shadow on the same surface. */
+.glass-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px var(--glass-rim-inner);
+  pointer-events: none;
+  z-index: 1;
 }
 
 .glass-card-stats {
@@ -484,9 +607,19 @@ button, a, input, textarea, select,
   --glass-card-shadow-lg: 0 18px 52px rgba(0, 0, 0, 0.6), 0 7px 18px rgba(0, 0, 0, 0.34);
 }
 
+/* Inner surface. Solid, never a second glass layer: a nested blurred surface
+   inside a glass card produces a visible seam and muddies the text behind it.
+   The radius is concentric with the enclosing card — the outer radius minus
+   the card's own padding — snapped to the scale. */
 .glass-card-inner {
-  background-color: var(--glass-inner-bg);
-  border: 0.5px solid var(--glass-inner-border);
+  background-color: var(--surface-nested);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-lg) !important;
+}
+
+/* An inner surface nested one level deeper steps down the scale with it. */
+.glass-card-inner .glass-card-inner {
+  border-radius: var(--radius-md) !important;
 }
 
 .glass-card:hover {
@@ -504,7 +637,7 @@ button, a, input, textarea, select,
 
 .exodus-hero {
   padding: 9px;
-  border-radius: 2rem;
+  border-radius: var(--radius-xl);
   background: linear-gradient(
     45deg,
     #a803038d 0%,
@@ -520,7 +653,7 @@ button, a, input, textarea, select,
 
 .exodus-hero .glass-card,
 .exodus-hero .glass-card-red {
-  border-radius: calc(2rem - 6px) !important;
+  border-radius: calc(var(--radius-xl) - 9px) !important;
   background-color: rgba(56, 1, 1, 0.524) !important;
   background-image: none !important;
   border-color: transparent !important;
@@ -591,8 +724,8 @@ button, a, input, textarea, select,
 }
 
 .glass-card-indigo {
-  background-image: linear-gradient(135deg, rgba(59,130,246,0.16) 0%, rgba(139,92,246,0.13) 50%, rgba(236,72,153,0.16) 100%);
-  border-color: rgba(99, 102, 241, 0.5);
+  background-image: linear-gradient(135deg, rgba(59,130,246,0.16) 0%, rgba(52,168,110,0.13) 50%, rgba(14,165,233,0.16) 100%);
+  border-color: rgba(59, 130, 246, 0.5);
 }
 
 /* E. Dark mode tints (stronger for visibility) */
@@ -668,8 +801,8 @@ button, a, input, textarea, select,
 }
 
 .dark .glass-card-indigo {
-  background-image: linear-gradient(135deg, rgba(59,130,246,0.21) 0%, rgba(139,92,246,0.15) 50%, rgba(236,72,153,0.21) 100%);
-  border-color: rgba(99, 102, 241, 0.55);
+  background-image: linear-gradient(135deg, rgba(59,130,246,0.21) 0%, rgba(52,168,110,0.15) 50%, rgba(14,165,233,0.21) 100%);
+  border-color: rgba(59, 130, 246, 0.55);
 }
 
 
@@ -869,12 +1002,30 @@ button, a, input, textarea, select,
 .mobile-nav-link,
 .btn,
 .button {
-  min-height: 44px;
-  min-width: 44px;
+  min-width: 24px;
+  min-height: 24px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+}
+
+.nav-link,
+.mobile-nav-link {
   padding: 12px 16px;
+  justify-content: flex-start;
+  border-radius: var(--radius-md);
+}
+
+/* Touch pointers keep the larger target; fine pointers use the documented
+   action heights. */
+@media (pointer: coarse) {
+  .nav-link,
+  .mobile-nav-link,
+  .btn,
+  .button {
+    min-height: 44px;
+    min-width: 44px;
+  }
 }
 
 footer a {
@@ -1190,57 +1341,174 @@ tr:hover td {
 
 .dark .author-button { color: #93c5fd !important; }
 
+/* ==========================================================================
+   16b. ACTIONS
+   One system for every button. Roles carry emphasis; size is a separate
+   axis. A view has one .btn-primary; everything else is .btn-secondary or
+   .btn-tertiary. Hover is a fill step, never a lift.
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 36px;
+  padding-inline: 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+              color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Icon box: reserved so the label does not shift in a busy state. */
+.btn > svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* Compact — 28px, radius-sm */
+.btn-sm {
+  height: 28px;
+  padding-inline: 10px;
+  gap: 6px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+}
+.btn-sm > svg { width: 14px; height: 14px; }
+
+/* Primary — the card's own next action. Tinted glass with a bright rim, so it
+   reads as part of the material rather than as a flat slab. */
+.btn-primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border-color: var(--btn-primary-edge);
+  box-shadow: var(--btn-primary-lift);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+  backdrop-filter: blur(12px) saturate(160%);
+}
+.btn-primary:hover {
+  background: var(--btn-primary-bg-hover);
+  border-color: var(--btn-primary-edge-hover);
+}
+.btn-primary:active {
+  background: var(--btn-primary-bg-press);
+  box-shadow: none;
+}
+
+/* Secondary — quiet glass, one step below the primary in presence. */
+.btn-secondary {
+  background: var(--btn-secondary-bg);
+  color: var(--text-primary);
+  border-color: var(--line-soft);
+  -webkit-backdrop-filter: blur(8px) saturate(140%);
+  backdrop-filter: blur(8px) saturate(140%);
+}
+.btn-secondary:hover { background: var(--surface-hover); border-color: var(--line-strong); }
+.btn-secondary:active { background: var(--surface-selected); }
+
+/* Tertiary — no permanent enclosure */
+.btn-tertiary {
+  background: transparent;
+  color: var(--link-color);
+  border-color: transparent;
+}
+.btn-tertiary:hover { background: var(--surface-hover); }
+.btn-tertiary:active { background: var(--surface-selected); }
+
+/* Destructive — danger text at rest; fill only on the confirming action */
+.btn-danger {
+  background: transparent;
+  color: var(--status-danger);
+  border-color: var(--line-strong);
+}
+.btn-danger:hover { background: color-mix(in srgb, var(--status-danger) 12%, transparent); }
+.btn-danger-confirm {
+  background: var(--status-danger);
+  color: #ffffff;
+  border-color: var(--status-danger);
+}
+.btn-danger-confirm:hover { background: color-mix(in srgb, var(--status-danger) 88%, #000000); }
+
+/* Accent variants — colour carries the destination or the program, not the
+   rank. Rank is still set by .btn-primary / .btn-secondary; these only tint. */
+.btn-accent-blue    { background: var(--classic-blue);   border-color: var(--classic-blue);   color: #ffffff; }
+.btn-accent-blue:hover { background: color-mix(in srgb, var(--classic-blue) 88%, #000000); border-color: transparent; }
+
+.btn-accent-purple  { background: var(--classic-purple); border-color: var(--classic-purple); color: #ffffff; }
+.btn-accent-purple:hover { background: color-mix(in srgb, var(--classic-purple) 88%, #000000); border-color: transparent; }
+
+.btn-accent-green   { background: var(--classic-green);  border-color: var(--classic-green);  color: #ffffff; }
+.btn-accent-green:hover { background: color-mix(in srgb, var(--classic-green) 88%, #000000); border-color: transparent; }
+
+.btn-accent-red     { background: var(--classic-red);    border-color: var(--classic-red);    color: #ffffff; }
+.btn-accent-red:hover { background: color-mix(in srgb, var(--classic-red) 88%, #000000); border-color: transparent; }
+
+/* Quiet accent — tinted fill with accent text, for secondary-weight actions
+   that still belong to a coloured program. */
+.btn-accent-quiet {
+  background: color-mix(in srgb, var(--accent, var(--classic-blue)) 12%, transparent);
+  border-color: color-mix(in srgb, var(--accent, var(--classic-blue)) 40%, transparent);
+  color: var(--accent, var(--classic-blue));
+}
+.btn-accent-quiet:hover {
+  background: color-mix(in srgb, var(--accent, var(--classic-blue)) 20%, transparent);
+}
+
+/* Legacy alias — existing markup keeps working, now on the system. */
 .secondary-button,
 .secondary-btn {
-  color: #1d4ed8;
-  border: 1px solid #93c5fd;
-  background: rgba(255, 255, 255, 0.493);
-  background-clip: padding-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 36px;
+  padding-inline: 16px;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  background: var(--surface-raised);
+  color: var(--text-primary);
+  border: 1px solid var(--line-strong);
   box-shadow: none;
-  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .secondary-button:hover,
 .secondary-btn:hover {
-  color: #1e40af;
-  border-color: #60a5fa;
-  background: rgba(255, 255, 255, 0.94);
+  background: var(--surface-hover);
+  color: var(--text-primary);
 }
 
 .secondary-button:active,
-.secondary-btn:active {
-  color: #1e3a8a;
-  border-color: #3b82f6;
-  background: rgba(191, 219, 254, 0.85);
-}
+.secondary-btn:active { background: var(--surface-selected); }
 
 .secondary-button:focus-visible,
 .secondary-btn:focus-visible {
-  color: #111827;
-  outline: none;
-  box-shadow: 0 0 0 2px rgba(0, 122, 255, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
-}
-
-.dark .secondary-button,
-.dark .secondary-btn {
-  color: #dbe9ff;
-  border-color: rgba(148, 196, 255, 0.527);
-  background: rgba(20, 40, 77, 0.56);
-}
-
-.dark .secondary-button:hover,
-.dark .secondary-btn:hover {
-  color: #f7fbff;
-  border-color: rgba(173, 215, 255, 0.373);
-  background: rgba(15, 30, 57, 0.68);
-}
-
-.dark .secondary-button:active,
-.dark .secondary-btn:active {
-  color: #ffffff;
-  border-color: rgba(198, 226, 255, 0.9);
-  background: rgba(34, 64, 120, 0.82);
 }
 
 /* ==========================================================================
@@ -1422,3 +1690,49 @@ tr:hover td {
 .dark .search-pill-core { background: rgba(34,197,94,0.2); color: #86efac; }
 .dark .search-pill-supporting { background: rgba(59,130,246,0.2); color: #93c5fd; }
 .dark .search-pill-detail { background: rgba(100,116,139,0.2); color: #cbd5e1; }
+
+/* ==========================================================================
+   22. PREFERENCE FALLBACKS
+   Glass degrades to a solid fill at the same level, edge, and radius, so that
+   every distinction the glass state communicates survives without it.
+   ========================================================================== */
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass-nav {
+    background: var(--glass-nav-fallback);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .glass-card {
+    background-color: var(--glass-card-fallback);
+    background-image: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  /* The inner specular line is a material cue, so it goes with the material;
+     the outer hairline stays and carries the boundary on its own. */
+  .glass-card::after { box-shadow: none; }
+
+  .glass-card,
+  .glass-nav,
+  .evidence-pill,
+  .nav-link,
+  [class*="backdrop-blur"] {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .glass-card,
+  .glass-nav,
+  .glass-card-inner {
+    border: 1px solid var(--line-strong);
+    background: Canvas;
+    forced-color-adjust: none;
+  }
+
+  .glass-card::after { box-shadow: none; }
+}

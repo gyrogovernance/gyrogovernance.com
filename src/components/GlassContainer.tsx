@@ -31,7 +31,7 @@ export const GlassContainer = React.forwardRef<HTMLDivElement, GlassContainerPro
     blur = 20,
     saturation = 180,
     luminosity = 100,
-    cornerRadius = 24,
+    cornerRadius,
     borderWidth = 1,
     borderOpacity = 0.2,
     shadowIntensity = 0.15,
