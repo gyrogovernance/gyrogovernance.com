@@ -10,7 +10,7 @@ tags: ["Collective Superintelligence", "Superintelligence", "AGI", "AI Governanc
 
 **If you expect a single runaway agent that outplans humanity, the answer is no. That is a technologically illiterate perspective.**
 
-In Bostrom's collective sense (Bostrom, 2014, ch. 2), networks of humans and machines that together outperform any isolated human mind are already an established condition. Those networks already run hiring, medicine, finance, education, and policy. In this framework, that operational structure is defined in our work as Artificial General Intelligence (AGI): the pervasive human–AI cooperation across economy, employment, education, and ecology.
+In Bostrom's collective sense (Bostrom, 2014, ch. 2), networks of humans and machines that together outperform any isolated human mind are already an established condition. Those networks already run hiring, medicine, finance, education, and policy. In this framework, that operational structure is defined in our work as Artificial General Intelligence (AGI): the pervasive human–AI cooperation across economy, employment, education, and ecosystem.
 
 AGI is not a future capability threshold. It is a highly unstable present state, where risks from Transformative AI are already escalating worldwide, with implications from unemployment to warfare.
 
@@ -18,11 +18,11 @@ In this work (Korompilias, 2025, Gyroscopic Global Governance), Artificial Super
 
 The central risk is therefore not an autonomous takeover. It is Gradual Disempowerment through Power Concentration displacement: treating AI outputs as if they were human authority, and losing the measurement of ancestry between Direct and Indirect Authority and Agency.
 
-The Gyroscopic Global Governance simulator asks how economy, employment, education, and ecology move toward that high-alignment regime.
+The Gyroscopic Global Governance simulator asks how economy, employment, education, and ecosystem move toward that high-alignment regime.
 
 The result is direct. Under several coordination strategies, and across 1000 random starting points, the domains converge to that balance and stay there. A separate check with Google Research's TimesFM ranks which of those paths look preferable next, and that ranking agrees closely with the simulator's own outcomes.
 
-**In plain terms: aligned Collective Superintelligence is a reachable governance regime, not a fantasy threshold. Reaching it dismantles the shared structure that keeps reproducing poverty, jobless displacement, misinformation, and ecological harm. It makes Unconditional High Income, work as alignment maintenance, and ecological regeneration structurally viable in our already Post-AGI world.**
+**In plain terms: aligned Collective Superintelligence is a reachable governance regime, not a fantasy threshold. Reaching it dismantles the shared structure that keeps reproducing poverty, jobless displacement, misinformation, and ecosystemic harm. It makes Unconditional High Income, work as alignment maintenance, and ecosystemic regeneration structurally viable in our already Post-AGI world.**
 
 ---
 
@@ -38,7 +38,7 @@ The result is direct. Under several coordination strategies, and across 1000 ran
 
 - SI is a 0–100 alignment index for each domain
 - SI ≥ 90 is the simulator's high-alignment region (the collective-superintelligence operating band in this model)
-- The gap below 90 marks coordination friction: gains lost to misinformation, accountability gaps, and ecological externalisation instead of distributable surplus
+- The gap below 90 marks coordination friction: gains lost to misinformation, accountability gaps, and ecosystemic externalisation instead of distributable surplus
 
 **How to read the milestones**
 
@@ -83,9 +83,9 @@ Post-AGI cooperation is already here. The simulator shows that the ASI-like equi
 
 The sandbox lets you compare seven coordination strategies on the path from operational AGI toward collective superintelligence at the target balance.
 
-**Ecology note**
+**Ecosystem note**
 
-Ecology SI stays near 100 in every run because the model weights canonical memory at 97.93%. The scenario-sensitive ecological story sits in the displacement measures (GTD, IVD, IAD, IID), not in that SI score.
+Ecosystem SI stays near 100 in every run because the model weights canonical memory at 97.93%. The scenario-sensitive ecosystemic story sits in the displacement measures (GTD, IVD, IAD, IID), not in that SI score.
 
 <div data-react-component="CompactScenarioExplorer"></div>
 
@@ -129,7 +129,7 @@ When that configuration holds:
 
 3. **Epistemic literacy.** Education aims at tracing sources, keeping multiple Authority types in view, owning conclusions, and keeping coherence over time.
 
-4. **Ecological regeneration.** Ecological strain is the downstream record of upstream governance displacement, so less harm is pushed outward as an external cost.
+4. **Ecosystemic regeneration.** Ecosystemic strain is the downstream record of upstream governance displacement, so less harm is pushed outward as an external cost.
 
 That is what collective superintelligence looks like when it is governed: not a smarter overlord, but a human–AI arrangement that can actually distribute surplus, organise work, keep knowledge accountable, and stop exporting harm.
 

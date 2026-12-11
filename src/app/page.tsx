@@ -431,7 +431,7 @@ export default function Home() {
                   Education
                 </span>
                 <span className="px-3 py-1 bg-green-600/10 dark:bg-green-900/40 text-green-600 dark:text-green-300 rounded-full text-xs font-medium">
-                  Ecology
+                  Ecosystem
                 </span>
               </div>
             </div>
@@ -1213,7 +1213,7 @@ export default function Home() {
                 <div className="text-left mb-4">
                   <SectionHeading icon={ChartBarIcon} level="h3">Convergence to equilibrium</SectionHeading>
                   <p className="text-xs sm:text-sm text-foreground-secondary">
-                    Models how human–AI systems align across Economy, Employment, Education, and Ecology, showing robust convergence to a stable equilibrium under seven coordination strategies.
+                    Models how human–AI systems align across Economy, Employment, Education, and Ecosystem, showing robust convergence to a stable equilibrium under seven coordination strategies.
                   </p>
                 </div>
                 <div className="flex items-center justify-center">
@@ -1233,7 +1233,7 @@ export default function Home() {
                   <li>Poverty resolves through coherent surplus distribution</li>
                   <li>Unemployment becomes alignment work rather than residual labour</li>
                   <li>Miseducation shifts toward epistemic literacy</li>
-                  <li>Ecological degradation appears as upstream displacement, not an external constraint</li>
+                  <li>Ecosystemic degradation appears as upstream displacement, not an external constraint</li>
                 </ul>
               </div>
             </div>

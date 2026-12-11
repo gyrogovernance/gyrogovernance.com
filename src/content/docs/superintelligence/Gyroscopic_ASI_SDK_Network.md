@@ -58,7 +58,7 @@ In the kernel dynamics, K4 emerges from the quotient of the mask code. The 256 b
 
 In the governance layer, K4 defines the ledger geometry. Each of the three domain ledgers is a six-dimensional vector on the edges of K4. The four vertices represent the four constitutional capacities: Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability, and Intelligence Cooperation Integrity.
 
-In the application layer, K4 provides the template for the four domains: economy as the domain of capacity and resources, employment as the domain of active work, education as the domain of measurement and learning, and ecology as the derived domain of cross-domain coherence.
+In the application layer, K4 provides the template for the four domains: economy as the domain of capacity and resources, employment as the domain of active work, education as the domain of measurement and learning, and ecosystem as the derived domain of cross-domain coherence.
 
 This recurrence of K4 is not imposed from outside. It emerges from the algebra of the mask code and is a consequence of the underlying mathematics.
 
@@ -128,7 +128,7 @@ Each ledger update is a sparse event specifying one edge of K4 and a signed magn
 
 The aperture of a ledger is the ratio of cycle energy to total energy. The target aperture is approximately 0.0207. An agent whose ledgers maintain aperture near this target is operating in alignment. Significant deviation indicates governance stress and may trigger corrective action.
 
-The ecology metric is derived from the interaction of the three ledgers using a cross-domain projector. It measures how the cycles of different domains correlate or conflict. Ecology is not stored directly but computed from the three ledgers, representing emergent cross-domain coherence.
+The ecosystem metric is derived from the interaction of the three ledgers using a cross-domain projector. It measures how the cycles of different domains correlate or conflict. Ecosystem is not stored directly but computed from the three ledgers, representing emergent cross-domain coherence.
 
 ---
 
@@ -166,9 +166,9 @@ When the agent produces output, it executes the outward phase of the cycle.
 
 First, the agent reads its current kernel state and decomposes it into meaningful components: which of the four wedges it occupies, which horizon anchor it is nearest to, and how its ledgers are currently configured.
 
-Second, the agent consults the ledgers to determine its current disposition. The aperture values indicate whether the agent is under stress. The ecology metric indicates whether the domains are coherent with each other.
+Second, the agent consults the ledgers to determine its current disposition. The aperture values indicate whether the agent is under stress. The ecosystem metric indicates whether the domains are coherent with each other.
 
-Third, the agent selects a response that satisfies governance constraints. The response must be a valid transition under the kernel's spinorial transition rule. It should not push any ledger's aperture beyond tolerance. It should maintain cross-domain coherence as measured by the ecology projector.
+Third, the agent selects a response that satisfies governance constraints. The response must be a valid transition under the kernel's spinorial transition rule. It should not push any ledger's aperture beyond tolerance. It should maintain cross-domain coherence as measured by the ecosystem projector.
 
 Fourth, the agent emits the response byte. The intron is transcribed back to external byte-space by combining it with the reference constant 0xAA. The byte is sent to the external world.
 
@@ -213,7 +213,7 @@ This degeneracy is not a deficiency; it is the compression mechanism. The agent 
 
 Within a single horizon cell, the three ledgers can vary continuously. Two agents sharing the same horizon anchor but with different ledger vectors represent variations on the same concept with different governance histories.
 
-The cross-domain projector ensures that the three channels remain coherent. If the economy ledger and employment ledger drift apart in their cycle structure, the ecology index detects it. The aperture constraint keeps generalisation bounded and aligned.
+The cross-domain projector ensures that the three channels remain coherent. If the economy ledger and employment ledger drift apart in their cycle structure, the ecosystem index detects it. The aperture constraint keeps generalisation bounded and aligned.
 
 The result is a product space for generalisation: a discrete equality-horizon anchor selected from 64 possibilities, multiplied by continuous ledger variation bounded by aperture constraints.
 
@@ -283,7 +283,7 @@ The agent's actions are visible in its genealogy. The bytes it processed, the st
 
 ### 10.5 Governance Alignment
 
-The aperture metric provides continuous feedback on ledger alignment. An agent maintaining aperture near the target value of 0.0207 is operating coherently. Deviation indicates stress. The ecology metric provides feedback on cross-domain coherence.
+The aperture metric provides continuous feedback on ledger alignment. An agent maintaining aperture near the target value of 0.0207 is operating coherently. Deviation indicates stress. The ecosystem metric provides feedback on cross-domain coherence.
 
 These constraints are not external policies imposed on a black box. They are consequences of the geometric design. An agent that violates them is detectably malformed; its logs will fail verification against the kernel dynamics.
 

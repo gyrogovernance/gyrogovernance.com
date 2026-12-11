@@ -22,7 +22,7 @@ export default function ReferencesSection() {
           Haushofer, J., & Shapiro, J. (2016). The short-term impact of unconditional cash transfers to the poor: Experimental evidence from Kenya. <em>Quarterly Journal of Economics</em>, 131(4), 1973–2042. https://doi.org/10.1093/qje/qjw025
         </p>
         <p>
-          Korompilias, B. (2026). <em>Gyroscopic Global Governance: Post-AGI Economy, Employment, Education and Ecology</em> (Edition 2). https://github.com/gyrogovernance/tools/blob/main/docs/post-agi-economy/GGG_Paper.md
+          Korompilias, B. (2026). <em>Gyroscopic Global Governance: Post-AGI Economy, Employment, Education and Ecosystem</em> (Edition 2). https://github.com/gyrogovernance/tools/blob/main/docs/post-agi-economy/GGG_Paper.md
         </p>
         <p>
           Kremer, M., & Miguel, E. (2007). The illusion of sustainability. <em>Quarterly Journal of Economics</em>, 122(3), 1007–1065. https://doi.org/10.1162/qjec.122.3.1007

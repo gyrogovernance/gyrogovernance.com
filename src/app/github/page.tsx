@@ -186,7 +186,7 @@ export default function GitHub() {
     },
     {
       name: "Alignment Infrastructure Routes (AIR)",
-      description: "Collective Superintelligence Architecture - Coordination infrastructure that amplifies human potential alongside AI through workforce capacity routing, funding allocation, and safety task distribution. Connects labs for scaling, funders for portfolio visibility, and everyone for paid verifiable contribution units across Economy, Employment, Education, and Ecology domains.",
+      description: "Collective Superintelligence Architecture - Coordination infrastructure that amplifies human potential alongside AI through workforce capacity routing, funding allocation, and safety task distribution. Connects labs for scaling, funders for portfolio visibility, and everyone for paid verifiable contribution units across Economy, Employment, Education, and Ecosystem domains.",
       url: "https://github.com/gyrogovernance/superintelligence",
       applicationCategory: "DeveloperApplication",
       keywords: ["Collective Superintelligence", "AI Coordination", "Workforce Capacity", "Safety Tasks", "Human-AI Integration"]
@@ -214,7 +214,7 @@ export default function GitHub() {
     },
     {
       name: "Gyroscopic Global Governance (GGG)",
-      description: "Collective Superintelligence Multi-domain Governance Sandbox - Models human-AI systems alignment across Economy, Employment, Education, and Ecology showing robust convergence to stable equilibrium under seven coordination strategies. Demonstrates poverty resolution, employment as alignment work, educational shifts to epistemic literacy, and ecological degradation as upstream displacement.",
+      description: "Collective Superintelligence Multi-domain Governance Sandbox - Models human-AI systems alignment across Economy, Employment, Education, and Ecosystem showing robust convergence to stable equilibrium under seven coordination strategies. Demonstrates poverty resolution, employment as alignment work, educational shifts to epistemic literacy, and ecosystemic degradation as upstream displacement.",
       url: "https://github.com/gyrogovernance/tools",
       applicationCategory: "DeveloperApplication",
       keywords: ["Post-AGI Governance", "Multi-domain Governance", "Human-AI Alignment", "Economic Modeling", "Governance Simulation"]
@@ -327,7 +327,7 @@ export default function GitHub() {
       emoji: '🍃',
       name: 'Alignment Infrastructure Routes (AIR)',
       title: 'Collective Superintelligence Architecture',
-      description: 'Coordination infrastructure that amplifies human potential alongside AI. Routes workforce capacity, funding, and safety tasks into a unified, verifiable history. Connects three critical groups: labs for scaling without chaos, funders for portfolio risk visibility, and everyone for paid, verifiable contribution units. Treats AI as part of collective network ensuring human agency scales with systems. Coordinates activity across Economy, Employment, Education, and Ecology.',
+      description: 'Coordination infrastructure that amplifies human potential alongside AI. Routes workforce capacity, funding, and safety tasks into a unified, verifiable history. Connects three critical groups: labs for scaling without chaos, funders for portfolio risk visibility, and everyone for paid, verifiable contribution units. Treats AI as part of collective network ensuring human agency scales with systems. Coordinates activity across Economy, Employment, Education, and Ecosystem.',
       url: 'https://github.com/gyrogovernance/superintelligence',
       tags: ['Collective Superintelligence', 'Workforce Routing', 'Safety Tasks', 'Human-AI Integration', 'Coordination Infrastructure'],
       gradient: 'from-yellow-500/10 via-amber-500/10 to-orange-500/10',
@@ -371,7 +371,7 @@ export default function GitHub() {
       emoji: '🌐',
       name: 'Gyroscopic Global Governance (GGG)',
       title: 'Collective Superintelligence Multi-domain Governance Sandbox',
-      description: 'Models how human-AI systems align across Economy, Employment, Education, and Ecology, showing robust convergence to a stable equilibrium under seven coordination strategies. Demonstrates that poverty resolves through coherent surplus distribution, unemployment becomes alignment work rather than residual labour, miseducation shifts toward epistemic literacy, and ecological degradation appears as upstream displacement, not external constraint.',
+      description: 'Models how human-AI systems align across Economy, Employment, Education, and Ecosystem, showing robust convergence to a stable equilibrium under seven coordination strategies. Demonstrates that poverty resolves through coherent surplus distribution, unemployment becomes alignment work rather than residual labour, miseducation shifts toward epistemic literacy, and ecosystemic degradation appears as upstream displacement, not external constraint.',
       url: 'https://github.com/gyrogovernance/tools',
       tags: ['Post-AGI Governance', 'Multi-domain Modeling', 'Economic Equilibrium', 'Alignment Strategies', 'Governance Simulation'],
       gradient: 'from-blue-500/10 via-cyan-500/10 to-emerald-500/10',
@@ -736,9 +736,9 @@ export default function GitHub() {
           <h3 className="text-xl font-semibold text-foreground mb-3">Post-AGI Multi-domain Governance</h3>
           <p className="mb-4">
             <strong>Gyroscopic Global Governance (GGG)</strong> models how human-AI systems align across <strong>Economy</strong>, <strong>Employment</strong>,
-            <strong>Education</strong>, and <strong>Ecology</strong>, demonstrating robust convergence to stable equilibrium under seven coordination strategies.
+            <strong>Education</strong>, and <strong>Ecosystem</strong>, demonstrating robust convergence to stable equilibrium under seven coordination strategies.
             Shows that <strong>poverty resolves</strong> through coherent surplus distribution, <strong>unemployment becomes alignment work</strong>,
-            <strong>miseducation shifts toward epistemic literacy</strong>, and <strong>ecological degradation</strong> appears as upstream displacement.
+            <strong>miseducation shifts toward epistemic literacy</strong>, and <strong>ecosystemic degradation</strong> appears as upstream displacement.
           </p>
 
           <h3 className="text-xl font-semibold text-foreground mb-3">LLM Alignment & AI Control Mechanisms</h3>

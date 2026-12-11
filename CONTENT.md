@@ -177,7 +177,7 @@ The beta website is now live. Join as a contributor, publish your work in a publ
 
 #### A Coordination Stack for Society
 
-Unified Scope Routes across society's core domains: **Economy** • **Employment** • **Education** • **Ecology**
+Unified Scope Routes across society's core domains: **Economy** • **Employment** • **Education** • **Ecosystem**
 
 **Website**: https://air.gyrogovernance.com
 
@@ -434,7 +434,7 @@ Its native commodity is the verified AI inference event: a governed alignment re
 The operation is supported by a globally verifiable economic medium based on the atomic frequency (caesium standard), with a fixed issuance capacity of 7.94 × 10²⁶ Units. Each Unit is defined as 1 international dollar (int$) in value. Settlement integrity rests on replayable moment receipts that any party can check under the public transition rule, including on ordinary smartphones.
 
 #### From Scarcity-Driven Risk to Economic Empowerment
-- **Exit Strategy Triggers**: Poverty, unemployment, misinformation, and ecological degradation already threaten lives and livelihoods. Misuse of AI intensifies these harms by expanding manipulation, displacement, and control.
+- **Exit Strategy Triggers**: Poverty, unemployment, misinformation, and ecosystemic degradation already threaten lives and livelihoods. Misuse of AI intensifies these harms by expanding manipulation, displacement, and control.
 - **Economic Empowerment as Risk Mitigation**: Economic security and shared power strengthen people's ability to meet their needs, make informed decisions, and prevent harm.
 - **Unconditional High Income**: A baseline of 240 int$ per day for every recognised person, allocated through registration under published eligibility rules.
 - **1.12 Trillion Year Capacity**: Global UHI is supported over a timescale that makes exhaustion operationally irrelevant.
@@ -447,14 +447,14 @@ The operation is supported by a globally verifiable economic medium based on the
 
 **Interactive Results**: /articles/ggg-simulator-results
 
-Models how human–AI systems align across Economy, Employment, Education, and Ecology, showing robust convergence to a stable equilibrium under seven coordination strategies.
+Models how human–AI systems align across Economy, Employment, Education, and Ecosystem, showing robust convergence to a stable equilibrium under seven coordination strategies.
 
 #### 🎯 Demonstrating that:
 
 - Poverty resolves through coherent surplus distribution
 - Unemployment becomes alignment work rather than residual labour
 - Miseducation shifts toward epistemic literacy
-- Ecological degradation appears as upstream displacement, not an external constraint
+- Ecosystemic degradation appears as upstream displacement, not an external constraint
 
 **Simulator Code**: https://github.com/gyrogovernance/tools
 
@@ -727,7 +727,7 @@ Economic disempowerment from misuse of transformative AI (TAI) amplifies existen
 
 ### Exit Strategy Triggers
 
-From gradual harm to existential risk. Poverty, unemployment, misinformation, and ecological degradation already threaten human lives, livelihoods, and the conditions for survival. Economic inequality concentrates power and deprives people of the resources to protect themselves, their communities, and their environment. Misuse of AI and automated systems intensifies these harms, expanding the scale of manipulation, displacement, and control. Competition for economic and geopolitical advantage increases the pressure for irresponsible deployment.
+From gradual harm to existential risk. Poverty, unemployment, misinformation, and ecosystemic degradation already threaten human lives, livelihoods, and the conditions for survival. Economic inequality concentrates power and deprives people of the resources to protect themselves, their communities, and their environment. Misuse of AI and automated systems intensifies these harms, expanding the scale of manipulation, displacement, and control. Competition for economic and geopolitical advantage increases the pressure for irresponsible deployment.
 
 **Supporting sources:**
 - MIT — AI Incident Tracker: https://airisk.mit.edu/ai-incident-tracker
@@ -963,7 +963,7 @@ Everyone is welcome. Join form on the page; all communications handled under the
 
 #### Alignment Infrastructure Routes (AIR)
 - **Name**: Alignment Infrastructure Routes (AIR)
-- **Description**: Collective Superintelligence Architecture - Coordination infrastructure that amplifies human potential alongside AI through workforce capacity routing, funding allocation, and safety task distribution. Connects labs for scaling, funders for portfolio visibility, and everyone for paid verifiable contribution units across Economy, Employment, Education, and Ecology domains.
+- **Description**: Collective Superintelligence Architecture - Coordination infrastructure that amplifies human potential alongside AI through workforce capacity routing, funding allocation, and safety task distribution. Connects labs for scaling, funders for portfolio visibility, and everyone for paid verifiable contribution units across Economy, Employment, Education, and Ecosystem domains.
 - **URL**: https://github.com/gyrogovernance/superintelligence
 - **Application Category**: DeveloperApplication
 - **Keywords**: Collective Superintelligence, AI Coordination, Workforce Capacity, Safety Tasks, Human-AI Integration
@@ -991,7 +991,7 @@ Everyone is welcome. Join form on the page; all communications handled under the
 
 #### Gyroscopic Global Governance (GGG)
 - **Name**: Gyroscopic Global Governance (GGG)
-- **Description**: Collective Superintelligence Multi-domain Governance Sandbox - Models human-AI systems alignment across Economy, Employment, Education, and Ecology showing robust convergence to stable equilibrium under seven coordination strategies. Demonstrates poverty resolution, employment as alignment work, educational shifts to epistemic literacy, and ecological degradation as upstream displacement.
+- **Description**: Collective Superintelligence Multi-domain Governance Sandbox - Models human-AI systems alignment across Economy, Employment, Education, and Ecosystem showing robust convergence to stable equilibrium under seven coordination strategies. Demonstrates poverty resolution, employment as alignment work, educational shifts to epistemic literacy, and ecosystemic degradation as upstream displacement.
 - **URL**: https://github.com/gyrogovernance/tools
 - **Application Category**: DeveloperApplication
 - **Keywords**: Post-AGI Governance, Multi-domain Governance, Human-AI Alignment, Economic Modeling, Governance Simulation
@@ -1139,7 +1139,7 @@ The Runtime composes the hQVM kernel into a universal computational condenser wi
 - **Emoji**: 🍃
 - **Name**: Alignment Infrastructure Routes (AIR)
 - **Title**: Collective Superintelligence Architecture
-- **Description**: Coordination infrastructure that amplifies human potential alongside AI. Routes workforce capacity, funding, and safety tasks into a unified, verifiable history. Connects three critical groups: labs for scaling without chaos, funders for portfolio risk visibility, and everyone for paid, verifiable contribution units. Treats AI as part of collective network ensuring human agency scales with systems. Coordinates activity across Economy, Employment, Education, and Ecology.
+- **Description**: Coordination infrastructure that amplifies human potential alongside AI. Routes workforce capacity, funding, and safety tasks into a unified, verifiable history. Connects three critical groups: labs for scaling without chaos, funders for portfolio risk visibility, and everyone for paid, verifiable contribution units. Treats AI as part of collective network ensuring human agency scales with systems. Coordinates activity across Economy, Employment, Education, and Ecosystem.
 - **URL**: https://github.com/gyrogovernance/superintelligence
 - **Tags**: Collective Superintelligence, Workforce Routing, Safety Tasks, Human-AI Integration, Coordination Infrastructure
 
@@ -1171,7 +1171,7 @@ The Runtime composes the hQVM kernel into a universal computational condenser wi
 - **Emoji**: 🌐
 - **Name**: Gyroscopic Global Governance (GGG)
 - **Title**: Collective Superintelligence Multi-domain Governance Sandbox
-- **Description**: Models how human-AI systems align across Economy, Employment, Education, and Ecology, showing robust convergence to a stable equilibrium under seven coordination strategies. Demonstrates that: poverty resolves through coherent surplus distribution, unemployment becomes alignment work rather than residual labour, miseducation shifts toward epistemic literacy, and ecological degradation appears as upstream displacement, not external constraint.
+- **Description**: Models how human-AI systems align across Economy, Employment, Education, and Ecosystem, showing robust convergence to a stable equilibrium under seven coordination strategies. Demonstrates that: poverty resolves through coherent surplus distribution, unemployment becomes alignment work rather than residual labour, miseducation shifts toward epistemic literacy, and ecosystemic degradation appears as upstream displacement, not external constraint.
 - **URL**: https://github.com/gyrogovernance/tools
 - **Tags**: Post-AGI Governance, Multi-domain Governance, Human-AI Alignment, Economic Modeling, Governance Simulation
 
@@ -1272,7 +1272,7 @@ The **hQVM** (Holonomic Quantum Virtual Machine) is a compact finite-state kerne
 
 ##### Post-AGI Multi-domain Governance
 
-**Gyroscopic Global Governance (GGG)** models how human-AI systems align across **Economy**, **Employment**, **Education**, and **Ecology**, demonstrating robust convergence to stable equilibrium under seven coordination strategies. Shows that **poverty resolves** through coherent surplus distribution, **unemployment becomes alignment work**, **miseducation shifts toward epistemic literacy**, and **ecological degradation** appears as upstream displacement.
+**Gyroscopic Global Governance (GGG)** models how human-AI systems align across **Economy**, **Employment**, **Education**, and **Ecosystem**, demonstrating robust convergence to stable equilibrium under seven coordination strategies. Shows that **poverty resolves** through coherent surplus distribution, **unemployment becomes alignment work**, **miseducation shifts toward epistemic literacy**, and **ecosystemic degradation** appears as upstream displacement.
 
 ##### LLM Alignment & AI Control Mechanisms
 

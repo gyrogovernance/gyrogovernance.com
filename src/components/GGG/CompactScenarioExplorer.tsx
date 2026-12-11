@@ -140,8 +140,8 @@ export default function CompactScenarioExplorer() {
           </div>
           <div className="flex items-center gap-2">
             <div className="w-2.5 h-0.5 bg-[#8b5cf6] flex-shrink-0"></div>
-            <span className="text-foreground-tertiary">Ecology:</span>
-            <span className="font-semibold text-foreground">{selectedScenario.finalSI.ecol.toFixed(2)}</span>
+            <span className="text-foreground-tertiary">Ecosystem:</span>
+            <span className="font-semibold text-foreground">{selectedScenario.finalSI.ecosys.toFixed(2)}</span>
           </div>
         </div>
       </div>

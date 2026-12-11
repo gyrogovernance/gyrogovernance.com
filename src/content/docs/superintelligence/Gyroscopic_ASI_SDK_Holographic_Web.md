@@ -20,7 +20,7 @@ The architecture inverts the conventional relationship between applications and 
 
 The atomic unit of the Holographic Web is the Moment. A Moment is not merely a timestamp or a state snapshot. It is the complete coordination context at a point of resolution, comprising four inseparable components.
 
-In the core kernel specification a shared moment refers to agreement on the kernel state s_t for a given byte ledger prefix. In this document, the term Moment is extended to include, in addition, the physical resolution cell (CSM) and the governance geometry (three K₄ domain ledgers and the derived ecology metric).
+In the core kernel specification a shared moment refers to agreement on the kernel state s_t for a given byte ledger prefix. In this document, the term Moment is extended to include, in addition, the physical resolution cell (CSM) and the governance geometry (three K₄ domain ledgers and the derived ecosystem metric).
 
 The first component is the physical resolution layer. This layer is grounded in the caesium-133 hyperfine transition frequency, which defines the SI second. The frequency establishes the finest temporal resolution at which coordination events can be physically distinguished. The Common Source Moment (CSM) is derived from this frequency as the total coordination capacity of a one-second causal light-sphere at atomic resolution, coarse-grained by the kernel's state space. The CSM is approximately 7.94 times 10 to the 26th power, a capacity so vast that saturation is physically impossible on any human timescale.
 
@@ -28,11 +28,11 @@ The second component is the structural state. This is a 24-bit value belonging t
 
 The third component is the governance geometry. This consists of three domain ledgers, one each for Economy, Employment, and Education. Each ledger is a six-dimensional vector on the edges of K4, the complete graph on four vertices. The vertices correspond to four constitutional capacities: Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability, and Intelligence Cooperation Integrity. The Hodge decomposition splits each ledger into gradient and cycle components, and the aperture measures the ratio of cycle energy to total energy. The target aperture of approximately 0.0207 represents structural alignment in the governance measurement layer, not a property of the kernel state itself.
 
-The fourth component is the ecology metric. This is derived from the interaction of the three domain ledgers using a cross-domain projector. It measures how the cycles of different domains correlate or conflict. Ecology is not stored directly but computed from the other three ledgers, representing emergent cross-domain coherence.
+The fourth component is the ecosystem metric. This is derived from the interaction of the three domain ledgers using a cross-domain projector. It measures how the cycles of different domains correlate or conflict. Ecosystem is not stored directly but computed from the other three ledgers, representing emergent cross-domain coherence.
 
 A Moment is therefore a joint object: a physical resolution cell, a discrete structural position, three continuous coordinate vectors, and a derived coherence measure. All coordination on the Holographic Web occurs within Moments.
 
-Summarising, a Moment M can be regarded as the tuple (CSM_cell, state24, {y_Econ, y_Emp, y_Edu}, ecology_metric).
+Summarising, a Moment M can be regarded as the tuple (CSM_cell, state24, {y_Econ, y_Emp, y_Edu}, ecosystem_metric).
 
 ### 2.2 The Pre-Computed Transition Structure
 
@@ -75,7 +75,7 @@ In the Holographic Web, the kernel serves as the universal coordination medium. 
 
 The kernel does not interpret the meaning of bytes. It performs structural transformations. The byte 0x3F does not mean "add to cart" or "send message" in any intrinsic sense. The mapping from application-level actions to bytes is a policy choice made at the application layer. This separation ensures that the kernel remains non-semantic while applications retain full expressiveness.
 
-The coordination medium provides several guarantees. Determinism means that the same byte sequence always produces the same state trajectory. Reversibility means that every transition has an algebraic inverse computable from the current state and byte. Finite bounds mean that there are exactly 4,096 distinct kernel coordination states from rest. The continuous governance coordinates (the three ledgers and ecology metric) sit on top of this finite structural base. Verifiability means that any party with the byte log can independently replay and confirm the state trajectory. In addition, the kernel achieves exact two-step uniformisation: any two-byte word from the archetype distributes probability mass exactly uniformly over Ω, with each of the 4,096 states receiving exactly 16 of the 65,536 possible two-byte words.
+The coordination medium provides several guarantees. Determinism means that the same byte sequence always produces the same state trajectory. Reversibility means that every transition has an algebraic inverse computable from the current state and byte. Finite bounds mean that there are exactly 4,096 distinct kernel coordination states from rest. The continuous governance coordinates (the three ledgers and ecosystem metric) sit on top of this finite structural base. Verifiability means that any party with the byte log can independently replay and confirm the state trajectory. In addition, the kernel achieves exact two-step uniformisation: any two-byte word from the archetype distributes probability mass exactly uniformly over Ω, with each of the 4,096 states receiving exactly 16 of the 65,536 possible two-byte words.
 
 ### 3.2 Genealogies
 
@@ -171,11 +171,11 @@ The equality horizon partitions into four vertex classes of 16 states each via t
 
 Each domain ledger is a six-dimensional vector on the edges of K4. The signed incidence matrix B has four rows (vertices) and six columns (edges). The gradient projection matrix is one-quarter times B-transpose times B. The cycle projection matrix is the identity minus the gradient projection. These are exact closed-form expressions requiring no numerical approximation.
 
-These governance structures (ledgers, Hodge decomposition, aperture, ecology projector) belong to the measurement medium at the application layer. They are optional from the perspective of the kernel dynamics, but are treated here as constitutive for the Holographic Web architecture.
+These governance structures (ledgers, Hodge decomposition, aperture, ecosystem projector) belong to the measurement medium at the application layer. They are optional from the perspective of the kernel dynamics, but are treated here as constitutive for the Holographic Web architecture.
 
 The aperture of a ledger is the squared norm of its cycle component divided by the squared norm of the full ledger. If the ledger is zero, the aperture is defined as zero. The kernel's intrinsic aperture, derived from the weight distribution of the mask code, is 5/256, approximately 0.01953. This is within 5.6 percent of the CGM target aperture of approximately 0.0207.
 
-The ecology projector operates on the stacked 18-dimensional vector of three domain ledgers. It uses the cycle projector of a K3 graph (the three-domain meta-graph) tensored with the six-dimensional identity. The resulting projector has rank six and extracts the irreducible cross-domain cycle content.
+The ecosystem projector operates on the stacked 18-dimensional vector of three domain ledgers. It uses the cycle projector of a K3 graph (the three-domain meta-graph) tensored with the six-dimensional identity. The resulting projector has rank six and extracts the irreducible cross-domain cycle content.
 
 ### 5.4 Capacity and Resolution
 
@@ -209,7 +209,7 @@ Every byte operation has an algebraic inverse. Under the spinorial transition ru
 
 ### 6.3 Finite Bounds
 
-The kernel state space has exactly 4,096 elements, and the transition table has exactly 1,048,576 entries. These discrete structural bounds are fixed regardless of application complexity. The governance layer introduces continuous degrees of freedom through the three K₄ ledgers and ecology metric, but all such configurations are anchored on this finite kernel state space. An application with a trillion users and a billion concurrent operations still coordinates through the same 4,096 structural states.
+The kernel state space has exactly 4,096 elements, and the transition table has exactly 1,048,576 entries. These discrete structural bounds are fixed regardless of application complexity. The governance layer introduces continuous degrees of freedom through the three K₄ ledgers and ecosystem metric, but all such configurations are anchored on this finite kernel state space. An application with a trillion users and a billion concurrent operations still coordinates through the same 4,096 structural states.
 
 ### 6.4 Verifiability
 

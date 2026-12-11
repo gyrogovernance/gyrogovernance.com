@@ -344,7 +344,7 @@ The CGM target aperture is approximately 0.0207. The relative difference is 5.6 
 
 ## Section 9: Cross-Domain Coherence
 
-The fourth domain, Ecology, is not updated by direct events. It is derived from the three boundary ledgers as a measure of their cross-domain correlation structure.
+The fourth domain, Ecosystem, is not updated by direct events. It is derived from the three boundary ledgers as a measure of their cross-domain correlation structure.
 
 ### Cross-Domain Projector
 
@@ -374,7 +374,7 @@ This aperture has the following behavior:
 
 These values are exact rational fractions verified by the test suite.
 
-### Ecology Index
+### Ecosystem Index
 
 An alternative measure is the signed coherence index E defined by:
 
@@ -388,7 +388,7 @@ This index has the following behavior:
 - Independent cycles: E is close to 0
 - Anti-aligned cycles: E is negative
 
-The ecology index is invariant under uniform scaling and under permutation of domains.
+The ecosystem index is invariant under uniform scaling and under permutation of domains.
 
 ---
 

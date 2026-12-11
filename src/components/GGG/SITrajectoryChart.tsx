@@ -13,7 +13,7 @@ interface DataPoint {
   SI_Econ: number;
   SI_Emp: number;
   SI_Edu: number;
-  SI_Ecol: number;
+  SI_Ecosys: number;
 }
 
 const parseNumber = (s: string): number | undefined => {
@@ -49,16 +49,16 @@ export default function SITrajectoryChart({ scenarioId }: SITrajectoryChartProps
         const econIndex = headers.indexOf('SI_Econ');
         const empIndex = headers.indexOf('SI_Emp');
         const eduIndex = headers.indexOf('SI_Edu');
-        const ecolIndex = headers.indexOf('SI_Ecol');
+        const ecosysIndex = headers.indexOf('SI_Ecosys');
         
-        if ([timeIndex, econIndex, empIndex, eduIndex, ecolIndex].some(i => i === -1)) {
+        if ([timeIndex, econIndex, empIndex, eduIndex, ecosysIndex].some(i => i === -1)) {
           throw new Error('Unexpected CSV format: required columns not found');
         }
         
         const parsed: DataPoint[] = [];
         for (let i = 1; i < lines.length; i++) {
           const values = lines[i].split(',');
-          if (values.length <= Math.max(timeIndex, econIndex, empIndex, eduIndex, ecolIndex)) {
+          if (values.length <= Math.max(timeIndex, econIndex, empIndex, eduIndex, ecosysIndex)) {
             continue;
           }
           
@@ -66,13 +66,13 @@ export default function SITrajectoryChart({ scenarioId }: SITrajectoryChartProps
           const SI_Econ = parseNumber(values[econIndex]);
           const SI_Emp = parseNumber(values[empIndex]);
           const SI_Edu = parseNumber(values[eduIndex]);
-          const SI_Ecol = parseNumber(values[ecolIndex]);
+          const SI_Ecosys = parseNumber(values[ecosysIndex]);
           
-          if (time == null || SI_Econ == null || SI_Emp == null || SI_Edu == null || SI_Ecol == null) {
+          if (time == null || SI_Econ == null || SI_Emp == null || SI_Edu == null || SI_Ecosys == null) {
             continue;
           }
           
-          parsed.push({ time, SI_Econ, SI_Emp, SI_Edu, SI_Ecol });
+          parsed.push({ time, SI_Econ, SI_Emp, SI_Edu, SI_Ecosys });
         }
         
         if (parsed.length === 0) {
@@ -158,10 +158,10 @@ export default function SITrajectoryChart({ scenarioId }: SITrajectoryChartProps
               />
               <Line 
                 type="monotone" 
-                dataKey="SI_Ecol" 
+                dataKey="SI_Ecosys" 
                 stroke="#8b5cf6" 
                 strokeWidth={2}
-                name="Ecology"
+                name="Ecosystem"
                 dot={false}
               />
               <ReferenceLine 

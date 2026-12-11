@@ -24,7 +24,7 @@ The Gyroscopic ASI hQVM Kernel is a multi-domain network coordination algorithm 
 
 Operationally, the hQVM Kernel is a byte-driven coordination kernel. It maintains an append-only byte ledger and begins from a universal rest configuration, GENE_MAC_REST. From that 24-bit canvas it applies the spinorial transition rule byte by byte, decomposing each byte (after transcription) into a 6-bit payload and a 2-bit family phase. This process yields a reproducible state trajectory, a compact routing signature, and replayable observables that any party can recompute.
 
-The kernel is designed to support governance-grade coordination across the GGG domains of Economy, Employment, Education, and Ecology. It does not interpret the empirical meaning of the input bytes. Instead, it performs structural transformations that make results reproducible, comparable, and auditable, while keeping authorization and accountability under Direct human agency at the application layer.
+The kernel is designed to support governance-grade coordination across the GGG domains of Economy, Employment, Education, and Ecosystem. It does not interpret the empirical meaning of the input bytes. Instead, it performs structural transformations that make results reproducible, comparable, and auditable, while keeping authorization and accountability under Direct human agency at the application layer.
 
 ### 1.2a The Three Computational Charts
 
@@ -575,9 +575,9 @@ The application layer maintains three domain ledgers:
 - Employment ledger: `y_Emp ∈ ℝ^6`
 - Education ledger: `y_Edu ∈ ℝ^6`
 
-**Ecology domain:**
+**Ecosystem domain:**
 
-Ecology is conceptually part of the four-domain GGG framework but is not ledger-updated directly in this specification. Ecology outputs MAY be derived from the three domain ledgers using application-layer computation. The specification of ecology derivation is out of scope for this version and remains an application-layer policy choice.
+Ecosystem is conceptually part of the four-domain GGG framework but is not ledger-updated directly in this specification. Ecosystem outputs MAY be derived from the three domain ledgers using application-layer computation. The specification of ecosystem derivation is out of scope for this version and remains an application-layer policy choice.
 
 ### 4.3.2 GovernanceEvent
 

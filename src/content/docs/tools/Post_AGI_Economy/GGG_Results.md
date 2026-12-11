@@ -7,7 +7,7 @@ CGM Constants
 
 Q_G = 4π = 12.566371
 m_a = 1/(2√(2π)) = 0.199471140201
-δ_BU = 0.195342176580 rad
+δ_BU = 0.195342178258 rad
 A* = 1 - δ_BU/m_a = 0.020700
 δ_BU/m_a = 0.979300
 
@@ -46,7 +46,7 @@ Choose time scale based on governance context.
 Scenario 1: Weak coupling (kappa=0.5)
 ==========
 
-Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecol
+Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecosys
 ------ ------------ ---------- ---------- ---------- ----------
 0      0.00         13.80      17.25      11.50      100.00
 20     20.00        43.11      60.95      32.12      99.58     
@@ -62,7 +62,7 @@ Final Lyapunov: V_CGM=0.164, V_stage=0.158, V_apert=0.006657
 Scenario 2: Canonical coupling (kappa=1.0)
 ==========
 
-Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecol
+Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecosys
 ------ ------------ ---------- ---------- ---------- ----------
 0      0.00         13.80      17.25      11.50      100.00
 20     20.00        62.01      98.71      47.68      99.63     
@@ -104,7 +104,7 @@ mappings for governance contexts.
 Scenario 3: Strong coupling (kappa=2.0)
 ==========
 
-Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecol
+Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecosys
 ------ ------------ ---------- ---------- ---------- ----------
 0      0.00         13.80      17.25      11.50      100.00
 20     20.00        76.35      85.36      74.25      99.75     
@@ -120,7 +120,7 @@ Final Lyapunov: V_CGM=0.186, V_stage=0.185, V_apert=0.000057
 Scenario 4: Low aperture (below A*)
 ==========
 
-Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecol
+Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecosys
 ------ ------------ ---------- ---------- ---------- ----------
 0      0.00         24.16      38.65      19.32      100.00
 20     20.00        28.70      58.59      40.54      99.52     
@@ -136,7 +136,7 @@ Final Lyapunov: V_CGM=0.158, V_stage=0.143, V_apert=0.014931
 Scenario 5: Asymmetric initial conditions
 ==========
 
-Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecol
+Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecosys
 ------ ------------ ---------- ---------- ---------- ----------
 0      0.00         48.31      20.70      100.00     100.00    
 20     20.00        77.59      51.82      47.56      99.83     
@@ -152,7 +152,7 @@ Final Lyapunov: V_CGM=0.098, V_stage=0.086, V_apert=0.011545
 Scenario 6: Initialized at A* (equilibrium)
 ==========
 
-Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecol
+Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecosys
 ------ ------------ ---------- ---------- ---------- ----------
 0      0.00         100.00     100.00     100.00     100.00
 20     20.00        38.62      47.37      47.98      99.87     
@@ -168,7 +168,7 @@ Final Lyapunov: V_CGM=0.107, V_stage=0.096, V_apert=0.010683
 Scenario 7: Uniform stage weights (null model)
 ==========
 
-Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecol
+Step   Time (steps) SI_Econ    SI_Emp     SI_Edu     SI_Ecosys
 ------ ------------ ---------- ---------- ---------- ----------
 0      0.00         13.80      17.25      11.50      100.00
 20     20.00        47.05      79.05      35.60      99.95     
@@ -212,7 +212,7 @@ Results exported to d:\Development\tools\research\prevention\simulator\results/
 ==========
 Summary - SI Values
 ==========
-Scenario                               kappa    SI_Econ     SI_Emp     SI_Edu    SI_Ecol     
+Scenario                               kappa    SI_Econ     SI_Emp     SI_Edu    SI_Ecosys     
 ----------
 1. Weak coupling                         0.5      91.37      94.47      95.71      99.98     
 2. Canonical coupling                    1.0      99.29      98.66      99.47     100.00     
@@ -228,7 +228,7 @@ Target                                    --     100.00     100.00     100.00   
 ==========
 Summary - Apertures
 ==========
-Scenario                               kappa     A_Econ      A_Emp      A_Edu     A_Ecol     
+Scenario                               kappa     A_Econ      A_Emp      A_Edu     A_Ecosys     
 ----------
 1. Weak coupling                         0.5     0.0227     0.0196     0.0216     0.0207     
 2. Canonical coupling                    1.0     0.0208     0.0210     0.0208     0.0207     
@@ -310,7 +310,7 @@ Scenario                            Domain     Stg1     Stg2     Stg3     Stg4
 ==========
 Summary - V_stage by Domain
 ==========
-Scenario                               kappa     Econ      Emp      Edu     Ecol
+Scenario                               kappa     Econ      Emp      Edu     Ecosys
 ----------
 1. Weak coupling                         0.5    0.000    0.000    0.000    0.000
 2. Canonical coupling                    1.0    0.000    0.000    0.000    0.000
@@ -324,7 +324,7 @@ Scenario                               kappa     Econ      Emp      Edu     Ecol
 ==========
 Summary - V_apert by Domain
 ==========
-Scenario                               kappa     Econ      Emp      Edu     Ecol
+Scenario                               kappa     Econ      Emp      Edu     Ecosys
 ----------
 1. Weak coupling                         0.5 0.004077 0.001618 0.000962 0.000000
 2. Canonical coupling                    1.0 0.000025 0.000091 0.000014 0.000000
@@ -336,7 +336,7 @@ Scenario                               kappa     Econ      Emp      Edu     Ecol
 ----------
 
 ==========
-Summary - Ecology Components (BU Vertex)
+Summary - Ecosystem Components (BU Vertex)
 ==========
 Scenario                               kappa      E_gov     E_info      E_inf    E_intel     
 ----------
@@ -349,13 +349,13 @@ Scenario                               kappa      E_gov     E_info      E_inf   
 7. Uniform weights (null)                1.0     0.4981     0.2317     0.2533     0.0167     
 ----------
 
-Note: SI_Ecol measures structural coherence (dominated by canonical memory).
+Note: SI_Ecosys measures structural coherence (dominated by canonical memory).
       Displacement measures: GTD=Governance Traceability, IVD=Information Variety,
       IAD=Inference Accountability, IID=Intelligence Integrity.
       V_CGM = total Lyapunov potential, V_stage = stage-profile displacement,
       V_apert = aperture deviation sum.
       Stage profiles show internal domain configuration (CS, UNA, ONA, BU stages).
-      Ecology components show BU-vertex stage balance from BU dual combination.
+      Ecosystem components show BU-vertex stage balance from BU dual combination.
 ==========
 
 (.venv) PS D:\Development\tools> & d:/Development/tools/.venv/Scripts/python.exe d:/Development/tools/research/prevention/simulator/historical_timeline.py
@@ -367,14 +367,14 @@ Milestones
 2016: A=0.400, SI=5.2 (AlphaGo)
 2020: A=0.250, SI=8.3 (GPT-3 release)
 2023: A=0.150, SI=13.8 (LLM adoption)
-2025: A=0.120, SI=17.2 (Present)
+2025: A=0.120, SI=17.2 (2025 calibration endpoint)
 
 ==========
 SI Thresholds
 ==========
 A* = 0.0207
-  threshold_90: A=0.0500, SI=41.4
-  threshold_95: A=0.0300, SI=69.0
+  threshold_90: A=0.0230, SI=90.0
+  threshold_95: A=0.0218, SI=95.0
   canonical: A=0.0207, SI=100.0
 
 ==========
@@ -417,3 +417,23 @@ Parameters
 A* = 0.0207
 κ_calibration = 0.1
 years_per_step_base = 3.000
+
+## Simulator-trajectory forecasting
+
+A zero-shot TimesFM 3 run evaluated 10-step forecasts from 40-step prefixes across seven scenarios and 15 simulator channels. There were 105 scenario-channel combinations and 52 rolling origins per combination. TimesFM had the lowest mean absolute error in 80 combinations, drift in 23, and last-value persistence in 2. The 10% to 90% forecast bands covered 90.5% of held-out simulator continuation values overall. Drift outperformed TimesFM under strong coupling and slightly under asymmetric initialization.
+
+A second experiment scored each scenario's forecasted continuation against the alignment objectives of this paper and ranked the seven scenarios by that score, at origins 40, 50, 60 and 70 and horizons 5, 10 and 20. Ranks run from 1, the most preferable predicted continuation, to 7, and each column below averages the twelve origin-horizon combinations.
+
+| Scenario | Rank from forecasts | Rank from actual outcomes |
+|---|---|---|
+| Uniform stage weights (null model) | 3.0 | 2.3 |
+| Asymmetric initial conditions | 3.0 | 2.7 |
+| Initialized at target aperture | 3.3 | 2.9 |
+| Strong coupling | 3.3 | 4.0 |
+| Low starting aperture | 4.2 | 4.6 |
+| Canonical coupling | 4.8 | 4.9 |
+| Weak coupling | 6.3 | 6.6 |
+
+The two orderings agree with a mean Spearman rank correlation of 0.74.
+
+Per-origin metrics, scenario-channel summaries, preference rankings and run manifests are stored in `research/prevention/simulator_forecasting/results/`.

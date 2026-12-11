@@ -66,7 +66,7 @@ The kernel's error-detection properties make tampering structurally visible. All
 
 ## 4. Canonical domains and application potential
 
-The router provides a shared spine for the totality of human and material operations. We coordinate this activity through four canonical domains: Economy, Employment, Education, and Ecology. This classification is a structural requirement for covering the system's recursive closure, allowing every profession and material consequence to be measured against the same coordinate system.
+The router provides a shared spine for the totality of human and material operations. We coordinate this activity through four canonical domains: Economy, Employment, Education, and Ecosystem. This classification is a structural requirement for covering the system's recursive closure, allowing every profession and material consequence to be measured against the same coordinate system.
 
 ### 4.1 Economy: Deterministic settlement and routing
 The router defines global settlement epochs. At 2.6 million steps per second, it can define many settlement windows per millisecond, exceeding the requirements of current global financial networks. This enables real-time cross-border finality and the deterministic routing of funds to processing shards without central clearing authorities. Audit becomes replay: regulators verify what transactions occurred at specific structural positions.
@@ -77,8 +77,8 @@ Using the Gyroscope Protocol, all professions report work-mix statistics that up
 ### 4.3 Education: Auditable capacity and credentials
 Educational credentials can be bound to shared moments and structural positions. A degree certifies that a learner maintained coherence at a specified set of complex router configurations. Verification is performed by replaying the assessment window rather than inspecting paper documents. This ensures that education focuses on building the epistemic literacy required to govern advanced systems.
 
-### 4.4 Ecology: Integrated accountability
-Ecological integrity is measured as the downstream accumulation of the other three domains. Environmental sensor networks bind their data to shared moments, making cross-border monitoring comparable and disputes about environmental data localisable. This treats ecological degradation not as an external accident, but as a measurable consequence of misalignments in economic and work patterns.
+### 4.4 Ecosystem: Integrated accountability
+Ecosystemic integrity is measured as the downstream accumulation of the other three domains. Environmental sensor networks bind their data to shared moments, making cross-border monitoring comparable and disputes about environmental data localisable. This treats ecosystemic degradation not as an external accident, but as a measurable consequence of misalignments in economic and work patterns.
 
 ---
 
@@ -157,7 +157,7 @@ The router is already aligned at the discrete level. Its intrinsic aperture, com
 
 As a Holonomic Quantum Virtual Machine (hQVM), the kernel provides structural guarantees no classical coordination medium can match: single-step hidden-subgroup resolution on the chirality register, exact 2-step uniformisation over Ω, and native error detection through the self-dual [12,6,2] code. These are not optimisations but mathematical invariants of the architecture. The non-Clifford resource δ_BU ≈ 0.195342178258 rad, combined with the Clifford backbone and K4 entangling gates, provides the ingredients for algebraic universality on standard silicon.
 
-The Artificial Superintelligence (ASI) regime is not the arrival of a runaway agent, but the achievement of this multi-domain equilibrium. It is the state where Economy, Employment, Education, and Ecology are all coordinated at the canonical aperture, maintaining resonant balance across all scales. The router provides the first entity-agnostic map for this journey, ensuring that coherence is not the absence of freedom, but the condition that makes freedom sustainable at scale.
+The Artificial Superintelligence (ASI) regime is not the arrival of a runaway agent, but the achievement of this multi-domain equilibrium. It is the state where Economy, Employment, Education, and Ecosystem are all coordinated at the canonical aperture, maintaining resonant balance across all scales. The router provides the first entity-agnostic map for this journey, ensuring that coherence is not the absence of freedom, but the condition that makes freedom sustainable at scale.
 
 **The path forward:** The hQVM advantages transform ASI alignment from constraint to navigation. Hidden subgroups reveal themselves in one step. Uniformisation happens exactly, not approximately. Compression is achieved by geometry, not algorithms. These structural properties mean that as AI systems grow more powerful, their coordination through this medium becomes more efficient, not more complex. The ASI regime emerges not through ever tighter external control, but through systems naturally seeking the efficiency advantages of aligned navigation.
 

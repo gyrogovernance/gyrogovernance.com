@@ -207,7 +207,7 @@ export default function Exodus() {
               <div className="glass-card-inner rounded-xl p-4 sm:p-6 space-y-4 mb-6">
                 <p className="text-sm sm:text-base text-foreground-secondary leading-relaxed">
                   <strong className="text-foreground">
-                    Poverty, unemployment, misinformation, and ecological
+                    Poverty, unemployment, misinformation, and ecosystemic
                     degradation already threaten human lives, livelihoods, and
                     the conditions for survival. Economic inequality
                     concentrates power and deprives people of the resources to
