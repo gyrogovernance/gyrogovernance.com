@@ -10,6 +10,8 @@ The research addresses critical challenges in machine learning systems through a
 
 Beyond technological innovation, the focus extends to ethical frameworks and governance models that ensure these systems serve societal needs while maintaining transparency and accountability.
 
+**Fiscal Host:** Gyro Governance is fiscally hosted by [Open Source Europe](https://www.opensourceeurope.org/), a Belgian nonprofit association (ASBL/vzw).
+
 ### Key Developments
 
 #### 🎯 Alignment Protocols
@@ -539,6 +541,9 @@ Testing across multiple leading AI models shows Gyroscope delivers substantial p
 
 ### Resources
 
+#### Articles
+*Featured articles carousel with links to all articles at /articles, followed by the View All Articles button and the Google Preferred Sources button.*
+
 #### Newsletter
 
 **The Walk**
@@ -645,8 +650,11 @@ Professional and Personal conflict resolution methodologies that inform AI align
 Informing AI Research through timeless Renaissance Insights on Linear Perspective, Quantum Physics, Holograms, and the Human Proportions as the base for all Systems of Design and Governance.
 - **YouTube**: https://www.youtube.com/watch?v=F8bjhRSi0vo&list=PLGYNxF_pnQgv9WorsLMsTjJXWMGxWSnlX
 
-#### Articles
-*Featured articles carousel with links to all articles at /articles*
+#### Fiscal Host
+
+Made in Greece and fiscally hosted by [Open Source Europe](https://www.opensourceeurope.org/), Belgium. Shown under the hero intro on the home page.
+
+The site footer also states, under the copyright line: "Gyro Governance Lab is made in Greece and fiscally hosted by [Open Source Europe](https://www.opensourceeurope.org/), a Belgian nonprofit association (ASBL/vzw)."
 
 ---
 
@@ -658,6 +666,7 @@ Informing AI Research through timeless Renaissance Insights on Linear Perspectiv
 - Evaluation Lab: https://github.com/gyrogovernance/diagnostics
 - Newsletter: https://www.linkedin.com/newsletters/the-walk-7115036597602967553/
 - Founder's Website: https://korompilias.github.io/
+- Fiscal Host: https://www.opensourceeurope.org/
 - Contact: basilkorompilias@gmail.com
 
 ---

@@ -139,6 +139,18 @@ export default function About() {
             <p className="text-foreground-secondary leading-relaxed">
               Rather than treating safety as a cosmetic filter applied after a model is trained, we study how alignment and auditability can be built directly into the computational structure of the system.
             </p>
+            <p className="mt-4 text-sm text-foreground-tertiary leading-relaxed">
+              Gyro Governance is fiscally hosted by{" "}
+              <a
+                href="https://www.opensourceeurope.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-classic-blue hover:text-classic-purple transition-colors duration-300 font-medium"
+              >
+                Open Source Europe
+              </a>
+              , a Belgian nonprofit association (ASBL/vzw).
+            </p>
           </div>
         </LiquidGlassCard>
 

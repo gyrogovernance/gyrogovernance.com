@@ -319,6 +319,18 @@ export default function RootLayout({
               <div className="max-w-6xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
                 <div className="text-center">
                   <p className="text-foreground-secondary font-medium">GYRO GOVERNANCE | 2026 | CC BY-SA 4.0</p>
+                  <p className="mt-2 text-sm text-foreground-tertiary">
+                    Gyro Governance Lab is made in Greece and fiscally hosted by{" "}
+                    <a
+                      href="https://www.opensourceeurope.org/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-classic-blue hover:text-classic-purple transition-colors duration-200 font-medium"
+                    >
+                      Open Source Europe
+                    </a>
+                    , a Belgian nonprofit association (ASBL/vzw).
+                  </p>
 
                   <nav className="mt-6" role="navigation" aria-label="Footer navigation">
                     <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-2 text-sm">

@@ -36,7 +36,7 @@ import EvidenceSources from "@/app/exodus/EvidenceSources";
 
 export default function Home() {
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 relative">
+    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 relative">
       {/* ================================================================
           HERO
           ================================================================ */}
@@ -51,6 +51,18 @@ export default function Home() {
         </p>
         <p className="text-xl text-foreground-secondary max-w-3xl mx-auto leading-relaxed">
           We ensure AI safety is epistemically grounded in mathematical physics and delivered through human capacity building. Our Open-Source work mitigates gradual disempowerment and power concentration from transformative AI, advancing existential risk preparedness.
+        </p>
+        <p className="mt-4 text-sm text-foreground-tertiary">
+          Made in Greece and fiscally hosted by{" "}
+          <a
+            href="https://www.opensourceeurope.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-classic-blue hover:text-classic-purple transition-colors duration-300 font-medium"
+          >
+            Open Source Europe
+          </a>
+          , Belgium.
         </p>
       </div>
 
@@ -1526,10 +1538,26 @@ export default function Home() {
       {/* ================================================================
           RESOURCES SECTION
           ================================================================ */}
-      <section className="mb-16 animate-fade-in-up" aria-labelledby="resources-heading">
+      <section className="animate-fade-in-up" aria-labelledby="resources-heading">
         <h2 id="resources-heading" className="text-3xl font-bold text-foreground mb-8 text-center">
           Resources
         </h2>
+
+        {/* Articles */}
+        <div id="articles" className="mb-12">
+          <h3 className="text-2xl font-semibold text-foreground-secondary mb-6 text-center">Articles</h3>
+          <ArticlesCarousel articles={listFeaturedArticles()} />
+          <div className="mt-8 flex flex-col items-center gap-4">
+            <Link
+              href="/articles"
+              className="btn btn-primary" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
+              aria-label="View all articles"
+            >
+              View All Articles
+            </Link>
+            <GooglePreferredSourceButton />
+          </div>
+        </div>
 
         {/* Newsletter */}
         <div className="mb-12">
@@ -1995,22 +2023,6 @@ export default function Home() {
                 </div>
               </div>
             </LiquidGlassCard>
-          </div>
-        </div>
-
-        {/* Articles */}
-        <div id="articles" className="mb-8">
-          <h3 className="text-2xl font-semibold text-foreground-secondary mb-6 text-center">Articles</h3>
-          <ArticlesCarousel articles={listFeaturedArticles()} />
-          <div className="mt-8 flex flex-col items-center gap-4">
-            <Link
-              href="/articles"
-              className="btn btn-primary" style={{ "--accent": "var(--classic-blue)" } as React.CSSProperties}
-              aria-label="View all articles"
-            >
-              View All Articles
-            </Link>
-            <GooglePreferredSourceButton />
           </div>
         </div>
       </section>
